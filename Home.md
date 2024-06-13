@@ -1,6 +1,6 @@
 # Software Systems
 
-* [Docker - Container Management](/2024/06/01/Docker-Cheatsheet.html)
+* [Docker - Container Management](http://kb.osoyalce.com/2024/06/01/Docker-Cheatsheet.html)
 * [Git - Version Control](/_posts/2024-05-31-Git-Cheatsheet.md)
 * [journalctl - Linux system log viewer](/_posts/2024-06-01-Journalctl-Cheatsheet.md)
 * [Mermaid - JavaScript Diagraming Markup](/_posts/2024-06-02-Mermaid-Cheatsheet.md)

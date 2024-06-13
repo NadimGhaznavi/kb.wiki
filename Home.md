@@ -1,6 +1,6 @@
 # Software Systems
 
-* [Docker - Container Management](/_posts/2024-06-01-Docker-Cheatsheet.md)
+* [Docker - Container Management](/2024/06/01/Docker-Cheatsheet.html)
 * [Git - Version Control](/_posts/2024-05-31-Git-Cheatsheet.md)
 * [journalctl - Linux system log viewer](/_posts/2024-06-01-Journalctl-Cheatsheet.md)
 * [Mermaid - JavaScript Diagraming Markup](/_posts/2024-06-02-Mermaid-Cheatsheet.md)
@@ -29,5 +29,5 @@
 * [CryptoNote - Monero XMR transaction privacy](/_posts/2024-06-07-CryptoNote-Cheatsheet.md)
 
 # HOWTOs
-* [Create-A-Container-Running-XMRig] |(/_posts/2024-06-01-Create-A-Container-Running-XMRig.md)
+* [Create-A-Container-Running-XMRig](/_posts/2024-06-01-Create-A-Container-Running-XMRig.md)
 * [Working with Python Generators](/_posts/2024-06-04-Python-Generators.md)                   

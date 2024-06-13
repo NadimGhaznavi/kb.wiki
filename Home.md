@@ -12,7 +12,8 @@
 * [Jekyll - Static Site Generator](/_posts/2024-06-05-Jekyll-Cheatsheet.md)
 
 # Python
-* [ZODB - Python Object Database](/_posts/2024-06-03-ZODB-Cheatsheet.md)
+* [ZODB - Python Object Database](http://kb.osoyalce.com/2024/06/03/ZODB-Cheatsheet.html)
+* [Working with Python Generators](http://kb.osoyalce.com/2024/06/04/Python-Generators.html)
 
 # JavaScript
 
@@ -30,4 +31,3 @@
 
 # HOWTOs
 * [Create-A-Container-Running-XMRig](/_posts/2024-06-01-Create-A-Container-Running-XMRig.md)
-* [Working with Python Generators](/_posts/2024-06-04-Python-Generators.md)                   

@@ -1,12 +1,12 @@
 # Software Systems
 
 * [Docker - Container Management](http://kb.osoyalce.com/2024/06/01/Docker-Cheatsheet.html)
-* [Git - Version Control](http://kb.osoyalce.com/2024/05/31/Git/Cheatsheet.html
-* [journalctl - Linux system log viewer](/_posts/2024-06-01-Journalctl-Cheatsheet.md)
-* [Mermaid - JavaScript Diagraming Markup](/_posts/2024-06-02-Mermaid-Cheatsheet.md)
-* [Sphinx - Documentation Generator](/_posts/2024-06-02-Sphinx-Cheatsheet.md)
-* [VTune - C/C++ Code Profiler](/_posts/2024-05-30-Vtune-Cheatsheet.md) 
-* [Tilix - Terminal Emulator](/_posts/2024-06-02-Tilix-Cheatsheet.md)
+* [Git - Version Control](http://kb.osoyalce.com/2024/05/31/Git/Cheatsheet.html)
+* [journalctl - Linux system log viewer](http://kb.osoyalce.com/2024/06/01/Journalctl-Cheatsheet.html)
+* [Mermaid - JavaScript Diagraming Markup](http://kb.osoyalce.com/2024/06/02/Mermaid-Cheatsheet.html)
+* [Sphinx - Documentation Generator](http://kb.osoyalce.com/2024/06/02/Sphinx-Cheatsheet.html)
+* [VTune - C/C++ Code Profiler](http://kb.osoyalce.com/2024/05/30/Vtune-Cheatsheet.html) 
+* [Tilix - Terminal Emulator](http://kb.osoyalce.com/2024/06/02/Tilix-Cheatsheet.html)
 
 # GitHub Pages
 * [Jekyll - Static Site Generator](/_posts/2024-06-05-Jekyll-Cheatsheet.md)

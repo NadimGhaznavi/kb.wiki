@@ -77,6 +77,18 @@ class Person():
       self._age = age
     return self._age
 
+  def __lt__(self, other):
+    return self.age() < other.age()
+
+  def __le__(self, other):
+    return self.age() <= other.age()
+
+  def __eq__(self, other):
+    return self.age() == other.age()
+
+  def __ne__(self, other):
+    return self.age() != other.age()
+
 Bob = Person(54)
 Jane = Person(65)
 Sally = Person(2)

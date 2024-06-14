@@ -71,21 +71,16 @@ from BTrees.OOBTree import TreeSet
 class Person():
   def __init__(self, age):
     self._age = age
-
   def age(self, age=None):
     if age:
       self._age = age
     return self._age
-
   def __lt__(self, other):
     return self.age() < other.age()
-
   def __le__(self, other):
     return self.age() <= other.age()
-
   def __eq__(self, other):
     return self.age() == other.age()
-
   def __ne__(self, other):
     return self.age() != other.age()
 

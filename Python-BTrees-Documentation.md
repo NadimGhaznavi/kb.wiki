@@ -41,7 +41,7 @@ from BTrees.OOBTree import TreeSet
 t = TreeSet()
 t.update({'cow', 'beaver', 'elephant', 'dog', 'aardvark'})
 
-if t.has_key('cow'):0
+if t.has_key('cow'):
   print(f"The tree contains a cow!")
 
 if not t.has_key('zero'):

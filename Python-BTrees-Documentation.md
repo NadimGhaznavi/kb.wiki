@@ -85,18 +85,64 @@ class Person():
     return self.age() != other.age()
   def __hash__(self):
     return hash(self.age())
+  def __str__(self):
+    return f"Person with age: {self.age()}"
 
 Bob = Person(54)
 Jane = Person(65)
+Henry = Person(65)
 Sally = Person(2)
 
 t = TreeSet()
-t.update({Bob, Jane, Sally})
+t.update({Bob, Jane, Henry, Sally})
 
 for elem in t.keys():
   print(f"{elem}")
 ```
+# Making sure your hash value is unique
 
+```
+from BTrees.OOBTree import TreeSet
+import persistent
+
+class Person(persistent.Persistent):
+  def __init__(self, age, name):
+    self.age = age
+    self.name = name
+  def __lt__(self, other):
+    if self.age < other.age:
+      return True
+    elif self.age == other.age and self.name < other.name:
+      return True
+    else:
+      return False
+  def __le__(self, other):
+    if self.age < other.age:
+      return True
+    elif self.age == other.age and self.name <= other.name:
+      return True
+    else:
+      return False
+  def __eq__(self, other):
+    return (self.age, self.name) == (other.age, other.name)
+  def __ne__(self, other):
+    return not (self == other)
+  def __hash__(self):
+    return hash((self.age, self.name))
+  def __str__(self):
+    return f"{self.name} ({self.age})"
+
+Bob = Person(54, 'Bob')
+Jane = Person(65, 'Jane')
+Sally = Person(2, 'Sally')
+Junior = Person(2, 'Junior')
+
+t = TreeSet()
+t.update({Bob, Jane, Sally, Junior})
+
+for elem in t.keys():
+  print(f"{elem}")
+```
 # Links
 
 * [Official BTrees Documenation](https://pythonhosted.org/BTrees/)

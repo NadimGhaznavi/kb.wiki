@@ -50,7 +50,6 @@ if not t.has_key('zero'):
 
 # Removing an item from a TreeSet
 ```
-```
 from BTrees.OOBTree import TreeSet
 t = TreeSet()
 t.update({'giraffe', 'cow', 'beaver', 'elephant', 'dog', 'aardvark'})

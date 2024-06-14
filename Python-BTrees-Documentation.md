@@ -83,6 +83,8 @@ class Person():
     return self.age() == other.age()
   def __ne__(self, other):
     return self.age() != other.age()
+  def __hash__(self):
+    return hash(self.age())
 
 Bob = Person(54)
 Jane = Person(65)

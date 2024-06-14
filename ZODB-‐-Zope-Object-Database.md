@@ -2,6 +2,18 @@
 
 This page provides links to information about ZODB and also provides code snippets.
 
+# Creating Databases
+
+When a program wants to use the ZODB it has to establish a connection, like any other database. For the ZODB we
+need 3 different parts: a storage, a database and finally a connection:
+
+```
+import ZODB, ZODB.FileStorage
+storage = ZODB.FileStorage.FileStorage('mydata.fs')
+db = ZODB.DB(storage)
+connection = db.open()
+root = connection.root
+
 # CLI Sandbox
 ```
 import sys
@@ -33,3 +45,4 @@ class TestObject:
 # Links
 
 * [ZODB Documentation Homepage](https://zodb.org/en/latest/)
+* [ZODB Documentation and Articles]+-(https://readthedocs.org/projects/zodborg/downloads/pdf/latest/)

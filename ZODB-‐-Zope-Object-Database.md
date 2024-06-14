@@ -15,7 +15,6 @@ connection = db.open()
 root = connection.root
 
 # CLI Sandbox
-```
 import sys
 import ZODB, ZODB.FileStorage
 

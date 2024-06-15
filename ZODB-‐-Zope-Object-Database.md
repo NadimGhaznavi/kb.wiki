@@ -44,4 +44,4 @@ class TestObject:
 # Links
 
 * [ZODB Documentation Homepage](https://zodb.org/en/latest/)
-* [ZODB Documentation and Articles]+-(https://readthedocs.org/projects/zodborg/downloads/pdf/latest/)
+* [ZODB Documentation and Articles](https://readthedocs.org/projects/zodborg/downloads/pdf/latest/)

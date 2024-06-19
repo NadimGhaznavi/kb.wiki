@@ -6,7 +6,7 @@ from ZODB import DB
 import transaction
 
 # Change next line to connect to your ZEO server
-addr = 'kronos.example.com', 1975
+addr = 'zeo.osoyalce.com', 51970
 storage = ClientStorage.ClientStorage(addr)
 db = DB(storage)
 conn = db.open()

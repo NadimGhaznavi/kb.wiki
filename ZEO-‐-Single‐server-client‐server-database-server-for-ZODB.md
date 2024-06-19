@@ -2,6 +2,9 @@
 
 * [Server configuration](https://zeo.readthedocs.io/en/latest/server.html)
 
+# Client configuration
+
+* [Client configuration](https://zeo.readthedocs.io/en/latest/clients.html)
 # Links
 
 * [ZEO 6.0.0](https://pypi.org/project/ZEO/) - Official documentation

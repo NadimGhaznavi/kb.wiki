@@ -1,4 +1,4 @@
-# Server cpmfiguration
+# Server configuration
 
 * [Server configuration](https://zeo.readthedocs.io/en/latest/server.html)
 

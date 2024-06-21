@@ -6,8 +6,8 @@ from ZODB import DB
 import transaction
 
 # Change next line to connect to your ZEO server
-###    The port number MUST be type INT, otherwise ClientStorage.ClientStorage(addr) 
-###    will timeout.
+###    The port number MUST be type INT, otherwise  
+###    ClientStorage.ClientStorage(addr) will timeout.
 addr = 'zeo.osoyalce.com', 51970
 storage = ClientStorage.ClientStorage(addr)
 db = DB(storage)

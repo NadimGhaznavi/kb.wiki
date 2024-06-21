@@ -29,6 +29,7 @@ transaction.commit()
 # Client configuration
 
 * [Client configuration](https://zeo.readthedocs.io/en/latest/clients.html)
+* https://zeo.readthedocs.io/en/stable/introduction.html
 # Links
 
 * [ZEO 6.0.0](https://pypi.org/project/ZEO/) - Official documentation

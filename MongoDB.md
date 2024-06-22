@@ -1,4 +1,4 @@
-# Cpmmect to MongoDB, Insert and Display Records
+# Connect to MongoDB, Insert and Display Records
 
 ```
 from pymongo import MongoClient

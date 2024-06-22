@@ -35,7 +35,7 @@ for record in cursor:
 ```
 
 
-# Connect to a MongoDB Cluser
+# Connect to a MongoDB Cluster
 ```
 from pymongo.mongo_client import MongoClient
 from pymongo.server_api import ServerApi

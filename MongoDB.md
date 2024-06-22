@@ -9,9 +9,9 @@ try:
 except:
 	print("Could not connect to MongoDB")
 
-db = myclient[“mydatabase”]
+db = myclient["mydatabase"]
 
-mycollection = db[“students”]
+mycollection = db["students"]
 
 student_rec1 = {
 		"name":"John Smith",

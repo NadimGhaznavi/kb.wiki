@@ -5,6 +5,7 @@ docker commit [container ID] [new image name]
 E.g.
 ```
 docker commit busy_wiles nadimdg/xmrig:auto4
+```
 
 # List all running containers
 ```

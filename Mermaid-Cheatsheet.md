@@ -13,10 +13,12 @@ The code below on this file generates the simple diagram below.
         B --> C[Server01]
         B --> D[Server02]
   </pre>
+```
   <script type="module">
     import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true });
   </script>
+
 ```
   <pre class="mermaid">
         graph TD
@@ -24,6 +26,7 @@ The code below on this file generates the simple diagram below.
         B --> C[Server01]
         B --> D[Server02]
   </pre>
+```
   <script type="module">
     import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
     mermaid.initialize({ startOnLoad: true });
@@ -45,14 +48,15 @@ sequenceDiagram
     John->>Bob: How about you?
     Bob-->>John: Jolly good!
 </div>
+```
 <script type="module">
   import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
   mermaid.initialize({ startOnLoad: true });
 </script>
-```
 
+```
 <div class="mermaid">
-sequenceDiagram
+  sequenceDiagram
     participant Alice
     participant Bob
     Alice->>John: Hello John, how are you?
@@ -64,7 +68,7 @@ sequenceDiagram
     John->>Bob: How about you?
     Bob-->>John: Jolly good!
 </div>
-
+```
 <script type="module">
    import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
    mermaid.initialize({ startOnLoad: true });

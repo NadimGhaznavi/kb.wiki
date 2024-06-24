@@ -3,7 +3,7 @@
 ```
 $ cd /opt/intel/oneapi/vtune/latest/bin64
 $ ./vtune-gui
-
+```
 # Create a Project
 
 Once the GUI has started, click on the *New Project...* button

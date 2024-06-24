@@ -17,7 +17,7 @@
 
 # JavaScript
 
-* [ApexCharts - JavaScript Charts](/wiki/Apex-Charts)
+* [ApexCharts - JavaScript Charts](/NadimGhaznavi/kb/wiki/Apex-Charts)
 
 # Configuration
 

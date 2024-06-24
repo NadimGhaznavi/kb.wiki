@@ -17,7 +17,7 @@
 
 # JavaScript
 
-* [ApexCharts - JavaScript Charts](/_posts/2024-06-07-ApexCharts-Cheatsheet.md)0
+* [ApexCharts - JavaScript Charts](/wiki/Apex-Charts)
 
 # Configuration
 

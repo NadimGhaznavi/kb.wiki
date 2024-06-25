@@ -52,10 +52,21 @@ try:
 except Exception as e:
     print(e)
 ```
+# Configure Replication
+
+This procedure configures two nodes, a master (kermit) anda slave (sally).
+
+As the *root* user on the master node:
+```
+mkdir -p /etc/mongodb/keys/
+openssl rand -base64 756 > /etc/mongodb/keys/mongo-key
+chmod 400 /etc/mongodb/keys/mongo-key
+chown -R mongodb:mongodb /etc/mongodb
+```
 
 # Links
 
-* [fivetran MongoDB Replication HOWTO](https://www.fivetran.com/learn/mongodb-database-replication)
+* [Hevo MongoDb Replication HOWTO](https://hevodata.com/learn/mongodb-replica-set-config/)
 * [MongoDB Replication](https://www.mongodb.com/docs/manual/replication/)
 * [Create and Query a Time Series Collection](https://www.mongodb.com/docs/manual/core/timeseries/timeseries-procedures/#std-label-timeseries-create-query-procedures)
 * [Analyze Time-Series Data with Python and MongoDB Using PyMongoArrow and Pandas](https://www.mongodb.com/developer/products/mongodb/time-series-data-pymongoarrow/)

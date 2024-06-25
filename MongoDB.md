@@ -55,5 +55,6 @@ except Exception as e:
 
 # Links
 
+* [MongoDB Replication](https://www.mongodb.com/docs/manual/replication/)
 * [Create and Query a Time Series Collection](https://www.mongodb.com/docs/manual/core/timeseries/timeseries-procedures/#std-label-timeseries-create-query-procedures)
 * [Analyze Time-Series Data with Python and MongoDB Using PyMongoArrow and Pandas](https://www.mongodb.com/developer/products/mongodb/time-series-data-pymongoarrow/)

@@ -1,4 +1,4 @@
-{{TOC}}
+<script src="/assets/js/toc.js"></script>
 
 # Connect to MongoDB, Insert and Display Records
 

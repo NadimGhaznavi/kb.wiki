@@ -1,5 +1,3 @@
-<script src="/assets/js/toc.js"></script>
-
 # Connect to MongoDB, Insert and Display Records
 
 ```
@@ -104,6 +102,11 @@ systemctl restart mongod
 ## Initiate replication
 ```
 $ mongo
+
+# Backup a MongoDb Database
+```
+mongodump
+```
 
 # Links
 

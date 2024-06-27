@@ -10,6 +10,7 @@
 # GitHub Pages
 * [Jekyll - Static Site Generator](/NadimGhaznavi/kb/wiki/Jekyll)
 * [GitHub - All things GitHub](/NadimGhaznavi/kb/wiki/GitHub)
+* [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github)
 
 # Python
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)

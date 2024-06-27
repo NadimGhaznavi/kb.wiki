@@ -1,3 +1,5 @@
+{{TOC}}
+
 # Connect to MongoDB, Insert and Display Records
 
 ```

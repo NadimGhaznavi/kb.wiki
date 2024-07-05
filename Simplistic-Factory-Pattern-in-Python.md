@@ -1,4 +1,4 @@
-'''
+```
 class ModelFactory:
     def create_model(model_type):
         if model_type == 'logistic_regression':
@@ -27,4 +27,4 @@ model_type = 'svm'
 model_factory = ModelFactory()
 model = model_factory.create_model(model_type)
 model.train(data)
-'''
+```

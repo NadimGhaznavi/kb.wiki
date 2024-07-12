@@ -1,3 +1,23 @@
+# Backup a MongoDb Collection
+```
+$ mongodump -d dev_db -c job_search 
+2024-07-12T04:26:10.745-0400	writing dev_db.job_search to dump/dev_db/job_search.bson
+2024-07-12T04:26:10.747-0400	done dumping dev_db.job_search (19 documents)
+$
+```
+
+# Restore a MongoDb Collection
+```
+$ mongorestore -d prod_db job_search.bson 
+2024-07-12T04:30:51.061-0400	checking for collection data in job_search.bson
+2024-07-12T04:30:51.061-0400	reading metadata for prod_db.job_search from job_search.metadata.json
+2024-07-12T04:30:51.692-0400	restoring prod_db.job_search from job_search.bson
+2024-07-12T04:30:51.858-0400	finished restoring prod_db.job_search (19 documents, 0 failures)
+2024-07-12T04:30:51.858-0400	no indexes to restore for collection prod_db.job_search
+2024-07-12T04:30:51.858-0400	19 document(s) restored successfully. 0 document(s) failed to restore.
+$
+```
+
 # Connect to MongoDB, Insert and Display Records
 
 ```

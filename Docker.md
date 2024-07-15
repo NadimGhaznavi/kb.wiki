@@ -1,4 +1,4 @@
-# Commit a snapshot of a running container and save it a docker image
+## Commit a snapshot of a running container and save it a docker image
 ```
 docker commit [container ID] [new image name]
 ```

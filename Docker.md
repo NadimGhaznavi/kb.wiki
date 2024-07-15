@@ -7,38 +7,38 @@ E.g.
 docker commit busy_wiles nadimdg/xmrig:auto4
 ```
 
-# List all running containers
+### List all running containers
 ```
 docker ps
 ```
 
-# List all containers
+### List all containers
 ```
 docker ps -a
 ```
 
-# Delete a container
+### Delete a container
 ```
 docker rm <container-name>
 ```
 
-# List all docker images
+### List all docker images
 ```
 docker images
 ```
 
-# Delete a docker image
+### Delete a docker image
 ```
 docker rmi <image-name>
 ```
-# Login to a running docker container
+### Login to a running docker container
 ```
 docker exec -it xmrig-dev /bin/sh
 ```
 
-# Create a new container
+## Create a new container
 
-## Create a Dockerfile
+### Create a Dockerfile
 First create a docker file. An example is shown below:
 ```
 FROM alpine:latest
@@ -59,7 +59,7 @@ Create a container and start it up.
 docker run -d xmrig-run
 ```
 
-# Push a Docker image to docker.hub
+### Push a Docker image to docker.hub
 ```
 docker push nadimdg/xmrig:autostart
 ```

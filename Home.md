@@ -3,6 +3,7 @@
 * [Docker - Container Management](/NadimGhaznavi/kb/wiki/Docker)
 * [journalctl - Linux system log viewer](/NadimGhaznavi/kb/wiki/journalctl)
 * [Mermaid - JavaScript Diagraming Markup](/NadimGhaznavi/kb/wiki/mermaid)
+* [monerod - Monero Blockchain Daemon][/NadimGhaznavi/kb/wiki/Monero Blockchain Daemon)
 * [MongoDb - MongoDb Object Database](/NadimGhaznavi/kb/wiki/MongoDb)
 * [Tilix - Terminal Emulator](/NadimGhaznavi/kb/wiki/Tilix)
 * [VTune - C/C++ Code Profiler](/NadimGhaznavi/kb/wiki/VTune) 

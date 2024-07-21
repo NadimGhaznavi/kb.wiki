@@ -51,6 +51,64 @@ post = {
 
 Note that documents can contain native Python types (like [datetime.datetime](https://docs.python.org/3/library/datetime.html#datetime.datetime) instances) which will be automatically converted to and from the appropriate [BSON](https://bsonspec.org/) types.
 
+### Inserting a Document
+
+To insert a document into a collection we can use the [insert_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.insert_one) method:
+
+```
+posts = db.posts
+post_id = posts.insert_one(post).inserted_id
+post_id
+ObjectId('...')
+```
+
+When a document is inserted a special key, "_id", is automatically added if the document doesn’t already contain an "_id" key. The value of "_id" must be unique across the collection. [insert_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.insert_one) returns an instance of [InsertOneResult](https://pymongo.readthedocs.io/en/stable/api/pymongo/results.html#pymongo.results.InsertOneResult). For more information on "_id", see the [documentation on _id](https://www.mongodb.com/docs/manual/reference/method/ObjectId/).
+
+After inserting the first document, the posts collection has actually been created on the server. We can verify this by listing all of the collections in our database:
+
+```
+db.list_collection_names()
+['posts']
+```
+
+### Getting a Single Document With [find_one()]
+
+(https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one)
+The most basic type of query that can be performed in MongoDB is [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one). This method returns a single document matching a query (or None if there are no matches). It is useful when you know there is only one matching document, or are only interested in the first match. Here we use [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one) to get the first document from the posts collection:
+
+```
+import pprint
+pprint.pprint(posts.find_one())
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['mongodb', 'python', 'pymongo'],
+ 'text': 'My first blog post!'}
+```
+
+The result is a dictionary matching the one that we inserted previously.
+
+Note
+
+The returned document contains an "_id", which was automatically added on insert.
+
+[find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one) also supports querying on specific elements that the resulting document must match. To limit our results to a document with author “Mike” we do:
+
+```
+pprint.pprint(posts.find_one({"author": "Mike"}))
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['mongodb', 'python', 'pymongo'],
+ 'text': 'My first blog post!'}
+```
+
+If we try with a different author, like “Eliot”, we’ll get no result:
+
+```
+posts.find_one({"author": "Eliot"})
+```
+
 ### Links
 
 * [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/)

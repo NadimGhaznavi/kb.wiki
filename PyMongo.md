@@ -19,6 +19,22 @@ Or use the MongoDB URI format:
 client = MongoClient("mongodb://localhost:27017/")
 ```
 
+### Getting a Collection
+
+A [collection](https://www.mongodb.com/docs/manual/core/databases-and-collections) is a group of documents stored in MongoDB, and can be thought of as roughly the equivalent of a table in a relational database. Getting a collection in PyMongo works the same as getting a database:
+
+```
+collection = db.test_collection
+```
+
+or (using dictionary style access):
+
+```
+collection = db["test-collection"]
+```
+
+An important note about collections (and databases) in MongoDB is that they are created lazily - none of the above commands have actually performed any operations on the MongoDB server. Collections and databases are created when the first document is inserted into them.
+
 ### Links
 
 * [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/)

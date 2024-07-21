@@ -16,6 +16,7 @@
 
 ### Python
 * [PyMongo](/NadimGhaznavi/kb/wiki/PyMongo)
+* [upnpc](/NadimGhaznavi/kb/wiki/upnpc) - Configuring Port Forwarding on your Router
 * [Python BTrees](/NadimGhaznavi/kb/wiki/Python-BTrees)
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)

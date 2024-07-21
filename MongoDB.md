@@ -72,56 +72,6 @@ try:
 except Exception as e:
     print(e)
 ```
-# Configure Replication
-
-## Make sure the nodes are accessible to each other.
-
-That's it! Make sure DNS works as well.
-
-## Generate the keys.
-This procedure configures two nodes, a master (kermit) anda slave (sally).
-
-As the *root* user on the master node:
-```
-mkdir -p /etc/mongodb/keys/
-openssl rand -base64 756 > /etc/mongodb/keys/mongo-key
-chmod 400 /etc/mongodb/keys/mongo-key
-chown -R mongodb:mongodb /etc/mongodb
-```
-Copy the generated key file to all other nodes at the same location i.e. into the  */etc/mongodb/keys* directory.
-
-## Update the Mongo configuration
-
-Edit the */etc/mongod.conf* and update the net > bindIp and Replication settings. A sample is shown below:
-```
-# mongod.conf
-storage:
-  dbPath: /var/lib/mongodb
-
-systemLog:
-  destination: file
-  logAppend: true
-  path: /var/log/mongodb/mongod.log
-
-net:
-  port: 27017
-  bindIp: 192.168.1.7
-
-processManagement:
-  timeZoneInfo: /usr/share/zoneinfo
-
-replication:
-  replSetName: "replicaset-01"
-```
-
-## Restart the server
-Restart the MongoDb server to make sure the changes made in the previous step are picked up:
-```
-systemctl restart mongod
-```
-## Initiate replication
-```
-$ mongo
 
 # Backup a MongoDb Database
 ```

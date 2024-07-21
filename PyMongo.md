@@ -1,3 +1,7 @@
+### Introduction and Scope
+
+This document provides excerpts from the [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/). 
+
 ### Making a Connection with MongoClient
 
 The first step when working with PyMongo is to create a [MongoClient](https://pymongo.readthedocs.io/en/stable/api/pymongo/mongo_client.html#pymongo.mongo_client.MongoClient) to the running mongod instance. Doing so is easy:
@@ -107,6 +111,66 @@ If we try with a different author, like “Eliot”, we’ll get no result:
 
 ```
 posts.find_one({"author": "Eliot"})
+```
+
+### Querying for More Than One Document
+
+To get more than a single document as the result of a query we use the [find()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find) method. [find()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find) returns a [Cursor](https://pymongo.readthedocs.io/en/stable/api/pymongo/cursor.html#pymongo.cursor.Cursor) instance, which allows us to iterate over all matching documents. For example, we can iterate over every document in the posts collection:
+
+```
+for post in posts.find():
+    pprint.pprint(post)
+
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['mongodb', 'python', 'pymongo'],
+ 'text': 'My first blog post!'}
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['bulk', 'insert'],
+ 'text': 'Another post!'}
+{'_id': ObjectId('...'),
+ 'author': 'Eliot',
+ 'date': datetime.datetime(...),
+ 'text': 'and pretty easy too!',
+ 'title': 'MongoDB is fun'}
+```
+
+Just like we did with [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one), we can pass a document to [find()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find) to limit the returned results. Here, we get only those documents whose author is “Mike”:
+
+```
+for post in posts.find({"author": "Mike"}):
+    pprint.pprint(post)
+
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['mongodb', 'python', 'pymongo'],
+ 'text': 'My first blog post!'}
+{'_id': ObjectId('...'),
+ 'author': 'Mike',
+ 'date': datetime.datetime(...),
+ 'tags': ['bulk', 'insert'],
+ 'text': 'Another post!'}
+``````
+
+
+### Counting
+
+If we just want to know how many documents match a query we can perform a [count_documents()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.count_documents) operation instead of a full query. We can get a count of all of the documents in a collection:
+
+```
+posts.count_documents({})
+3
+```
+
+or just of those documents that match a specific query:
+
+```
+posts.count_documents({"author": "Mike"})
+2
 ```
 
 ### Links

@@ -23,7 +23,10 @@
 * [ApexCharts](/NadimGhaznavi/kb/wiki/Apex-Charts) - JavaScript Charts
 
 ### Configuration
-* [Lexmark Printer Configuration](//NadimGhaznavi/kb/wiki/Lexmark-3224-DW-Printer)
+* [Lexmark Printer Configuration](/NadimGhaznavi/kb/wiki/Lexmark-3224-DW-Printer)
+
+### Shell Scripting Tricks
+* [Replace a Space with a Hyphen for All Files in a Directory](/NadimGhaznavi/kb/wiki/Replace-a-Space-with-a-Hyphen-for-All-Files-in-a-Directory)
 
 ### Cryptocurrency
 

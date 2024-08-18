@@ -19,6 +19,9 @@ REPOSITORY        TAG         IMAGE ID       CREATED       SIZE
 jenkins/jenkins   lts-jdk17   7bf0dfc06ae6   11 days ago   469MB
 # 
 ```
+This image does not contain the Docker CLI, and is not bundled with the frequently used Blue Ocean plugins and its features. 
+
+
 
 ### Links
 

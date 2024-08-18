@@ -1,6 +1,7 @@
 ### Misc. Software Systems
 
 * [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container Management
+* [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation Server
 * [journalctl](/NadimGhaznavi/kb/wiki/journalctl) - Linux system log viewer
 * [Mermaid](/NadimGhaznavi/kb/wiki/mermaid) - JavaScript Diagraming Markup
 * [MongoDb](/NadimGhaznavi/kb/wiki/MongoDb) - MongoDb Object Database

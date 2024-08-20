@@ -25,7 +25,7 @@
 
 ### Configuration
 * [Lexmark Printer Configuration](/NadimGhaznavi/kb/wiki/Lexmark-3224-DW-Printer)
-* [TekSavvy DNS Servers](/NadimGhaznavi/kb/wiki/TekSavvy-DNS-Servers)
+* [General TekSavvy Information](/NadimGhaznavi/kb/wiki/General-TekSavvy-Information)
 
 ### Shell Scripting Tricks
 * [Replace a Space with a Hyphen for All Files in a Directory](/NadimGhaznavi/kb/wiki/Replace-a-Space-with-a-Hyphen-for-All-Files-in-a-Directory)

@@ -16,6 +16,7 @@
 
 ### Python
 * [PyMongo](/NadimGhaznavi/kb/wiki/PyMongo) - Python library for accessing MongoDb
+* [Handling Floating Point Math with Python and MongoDb](/NadimGhaznavi/kb/wiki/Handling-Floating-Point-Math-with-Python-and-MongoDb)
 * [Python BTrees](/NadimGhaznavi/kb/wiki/Python-BTrees)
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)

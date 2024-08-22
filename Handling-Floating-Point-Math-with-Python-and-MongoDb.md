@@ -26,14 +26,14 @@ mongodb_port = 27017
 # Example MongoDb database name
 mongodb_db_name = "my_db"
 # Example MongoDb collection name
-mongodb_collection = "my_col"
+mongodb_collection_name = "my_col"
 
 # Open a connection to MongoDb
 db_client = MongoClient(f"mongodb://{mongodb_server}:{mongodb_port}/")
 # Get the database handle
 mongo_db = db_client[mongo_db_name]
 # Get the collection handle
-mongo_collection = mongo_db[mongo_collection_name]
+mongo_collection = mongo_db[mongodb_collection_name]
 
 # High precision floating point number as a string datatype
 string_num = "0.123456789012"
@@ -67,7 +67,7 @@ new_num = Decimal128(cur_value.to_decimal() + Decimal128("0.000000000001").to_de
 # Query to retrieve the newly created document
 my_query = {'some_name': 'high_precision_example_doc'}
 # Specify which key/value pair to update
-new_value = { "$set": { 'some_name': new_num }}
+new_value = { "$set": { 'some_num': new_num }}
 
 # Update the number in MongoDb
 mongo_collection.update_one(my_query, new_value)

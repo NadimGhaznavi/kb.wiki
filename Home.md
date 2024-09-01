@@ -1,18 +1,19 @@
 ### Misc. Software Systems
 
-* [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container Management
-* [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation Server
+* [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container management
+* [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation server
 * [journalctl](/NadimGhaznavi/kb/wiki/journalctl) - Linux system log viewer
-* [Mermaid](/NadimGhaznavi/kb/wiki/mermaid) - JavaScript Diagraming Markup
-* [MongoDb](/NadimGhaznavi/kb/wiki/MongoDb) - MongoDb Object Database
-* [Tilix](/NadimGhaznavi/kb/wiki/Tilix) - Terminal Emulator
-* [VTune](/NadimGhaznavi/kb/wiki/VTune) - C/C++ Code Profiler
+* [Mermaid](/NadimGhaznavi/kb/wiki/mermaid) - JavaScript diagraming markup
+* [MongoDb](/NadimGhaznavi/kb/wiki/MongoDb) - MongoDb no SQL semi-structured database
+* [Rasa](/NadimGhaznavi/kb/wiki/Rasa) - ML and AI development framework
+* [Tilix](/NadimGhaznavi/kb/wiki/Tilix) - Terminal emulator
+* [VTune](/NadimGhaznavi/kb/wiki/VTune) - C/C++ code profiler
 
 ### Git, GitHub and Jekyll
-* [Jekyll](/NadimGhaznavi/kb/wiki/Jekyll) - Static Site Generator
+* [Jekyll](/NadimGhaznavi/kb/wiki/Jekyll) - Static site generator
 * [GitHub](/NadimGhaznavi/kb/wiki/GitHub) - All things GitHub
 * [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github)
-* [Git](/NadimGhaznavi/kb/wiki/Git) - Version Control
+* [Git](/NadimGhaznavi/kb/wiki/Git) - Version control
 
 ### Python
 * [PyMongo](/NadimGhaznavi/kb/wiki/PyMongo) - Python library for accessing MongoDb

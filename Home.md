@@ -38,6 +38,7 @@
 * [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
 * [CryptoNote](/NadimGhaznavi/kb/wiki/CryptoNote) - Monero XMR transaction privacy
 * [monerod](/NadimGhaznavi/kb/wiki/Monero-Blockchain-Daemon) - Monero Blockchain Daemon
+* [Building a Monero XMR Mining Rig](/NadimGhaznavi/kb/wiki/Building-A-XMR-Mining-Rig)
 
 ### HOWTOs
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)

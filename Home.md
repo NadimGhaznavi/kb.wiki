@@ -25,6 +25,7 @@
 
 ### Linux
 * [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)
+* [Configuring a Persistent WiFi Connection using WPA Supplicant](/NadimGhaznavi/kb/wiki/Configuring-a-Persistent-WiFi-Connection-using-WPA-Supplicant)
 
 ### JavaScript
 * [ApexCharts](/NadimGhaznavi/kb/wiki/Apex-Charts) - JavaScript Charts
@@ -44,8 +45,6 @@
 * [Haveno](/NadimGhaznavi/kb/wiki/Haveno) - A decentralized exchange platform based on Monero XMR
 * [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
 * [monerod](/NadimGhaznavi/kb/wiki/Monero-Blockchain-Daemon) - Monero Blockchain Daemon
-
-
 
 ### HOWTOs
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)

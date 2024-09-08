@@ -8,11 +8,13 @@ GRUB_CMDLINE_LINUX_DEFAULT="quiet"
 New line:
 ```
 GRUB_CMDLINE_LINUX_DEFAULT="quiet transparent_hugepage=always"
+```
 
-Finally, rebuild the kernel boot image to include the new settings:
+Rebuild the kernel boot image to include the new settings:
 ```
 sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
+
 Finally, you'll need to reboot to pickup the new change.
 ```
 sudo shutdown -r now

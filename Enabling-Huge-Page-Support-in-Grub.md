@@ -13,3 +13,7 @@ Finally, rebuild the kernel boot image to include the new settings:
 ```
 sudo grub-mkconfig -o /boot/grub/grub.cfg
 ```
+Finally, you'll need to reboot to pickup the new change.
+```
+sudo shutdown -r now
+```

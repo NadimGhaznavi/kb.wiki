@@ -23,6 +23,9 @@
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)
 * [Unit Testing With Python](/NadimGhaznavi/kb/wiki/Unit-Testing-With-Python)
 
+### Linux
+* [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)
+
 ### JavaScript
 * [ApexCharts](/NadimGhaznavi/kb/wiki/Apex-Charts) - JavaScript Charts
 

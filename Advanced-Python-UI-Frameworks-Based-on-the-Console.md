@@ -30,3 +30,4 @@ While Pygame might be more complex than other console-based frameworks due to it
 ## Links
 
 * [Pygame Documentation Homepage](https://www.pygame.org/docs/)
+* My [Pygame](NadimGhaznavi/kb/wiki/Pygame) Wiki Page

@@ -22,6 +22,7 @@
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)
 * [Unit Testing With Python](/NadimGhaznavi/kb/wiki/Unit-Testing-With-Python)
+* [Advanced Python UI Frameworks Based on the Console](/NadimGhaznavi/kb/wiki/Advanced-Python-UI-Frameworks-Based-on-the-Console)
 
 ### Linux
 * [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)

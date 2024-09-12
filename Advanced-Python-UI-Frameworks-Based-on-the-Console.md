@@ -49,4 +49,5 @@ I was unable to install this software. *pip install npyscreen* failed with a the
 
 ## Links
 
-* [Asciimatics Documentation Homepage](https://pypi.org/project/asciimatics/)
+* [Asciimatics Documentation Homepage]https://asciimatics.readthedocs.io/en/stable/)
+* [Asciimatics Introduction](https://pypi.org/project/asciimatics/)

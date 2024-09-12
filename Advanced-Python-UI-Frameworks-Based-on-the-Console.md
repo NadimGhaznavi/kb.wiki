@@ -39,7 +39,14 @@ While Pygame might be more complex than other console-based frameworks due to it
 
 Npyscreen is a python widget library and application framework for programming terminal or console applications. It is built on top of ncurses, which is part of the standard library.
 
+I was unable to install this software. *pip install npyscreen* failed with a the error *TypeError: canonicalize_version() got an unexpected keyword argument 'strip_trailing_zero'*
+
 ## Links
 
 * [Npyscreen Documentation Homepage](https://npyscreen.readthedocs.io/index.html)
 
+# Asciimatics
+
+## Links
+
+* [Asciimatics Documentation Homepage](https://pypi.org/project/asciimatics/)

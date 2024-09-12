@@ -5,6 +5,7 @@ This page provides information on various advanced Python console-based framewor
 The following topics are covered within the scope of this document:
 
 * Pygame: A versatile framework that supports console-based applications with advanced UI features.
+* Npyscreen: A widget library and application framework. 
 * Asciimatics: A library for building animated text-based graphics and visual effects.
 * Prompt Toolkit: A library for building interactive command-line applications with features like syntax highlighting and autocompletion.
 * Cursive: A lightweight and flexible library for creating console-based user interfaces.
@@ -17,6 +18,8 @@ Each section will provide an overview of the framework, discuss its key features
 ## Introduction 
 
 Pygame is a versatile, open-source library for game development in Python. Although primarily known for graphical games, Pygame also supports creating console-based applications with advanced UI features. It's built on top of the Simple DirectMedia Layer (SDL) and offers extensive control over input handling, graphics, and audio.
+
+In my exploration of Pygame I discovered that while it seems to be an awesome library for creating games, it's not focused on creating widgets for basic user interfaces. As such, it doesn't meet my needs. I'm not a game developer. I'm a backend, front-end and middleware developer. Next!!!!
 
 Key features of Pygame include:
 
@@ -31,3 +34,12 @@ While Pygame might be more complex than other console-based frameworks due to it
 
 * [Pygame Documentation Homepage](https://www.pygame.org/docs/)
 * My [Pygame](NadimGhaznavi/kb/wiki/Pygame) Wiki Page
+
+# Npyscreen
+
+Npyscreen is a python widget library and application framework for programming terminal or console applications. It is built on top of ncurses, which is part of the standard library.
+
+## Links
+
+* [Npyscreen Documentation Homepage](https://npyscreen.readthedocs.io/index.html)
+

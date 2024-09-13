@@ -2,6 +2,10 @@
 
 This page outlines some notable features of the Asciimatics UI library.
 
+# Colour Codes for 256 Color Terminals
+
+![](/img/256_colour_codes.png)
+
 # Screen Class Colour Constants
 
 | Constant Name  | Constant Value |

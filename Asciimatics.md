@@ -2,6 +2,19 @@
 
 This page outlines some notable features of the Asciimatics UI library.
 
+# Screen Class Colour Constants
+
+| Constant Name  | Constant Value |
+|----------------|----------------|
+| COLOUR_BLACK   | 0              |
+| COLOUR_RED     | 1              |
+| COLOUR_GREEN   | 2              |
+| COLOUR_YELLOW  | 3              |
+| COLOUR_BLUE    | 4              |
+| COLOUR_MAGENTA | 5              |
+| COLOUR_CYAN    | 6              |
+| COLOUR_WHITE   | 7              |
+
 # Widget Types
 
 The table below shows the built in widget types.

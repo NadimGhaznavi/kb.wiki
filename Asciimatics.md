@@ -82,3 +82,4 @@ The diagram below shows the nested relationship of layouts, frames and widgets.
 # Links
 
 * [Asciimatics Documentation Homepage](https://asciimatics.readthedocs.io/en/stable/index.html)
+* [Sample Programs using Ascimatics](https://github.com/peterbrittain/asciimatics/tree/master/samples)

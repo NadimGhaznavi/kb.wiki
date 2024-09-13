@@ -6,6 +6,19 @@ This page outlines some notable features of the Asciimatics UI library.
 
 ![](/NadimGhaznavi/kb/blob/main/img/256_colour_codes.png)
 
+# Screen Class Text Attributes
+
+Attributes are a way of modifying the displayed text in some basic ways that early hardware terminals supported before they had colours. Most systems don’t use hardware terminals any more, but the concept persists in all native console APIs and so is also used here.
+
+Supported attributes are defined by the A_xxx constants in the Screen class. The full list is as follows:
+
+| Constant Name | Constant Value |
+|---------------|----------------|
+| A_BOLD        | 1              |
+| A_NORMAL      | 2              |
+| A_REVERSE     | 3              |
+| A_UNDERLINE   | 4              |
+
 # Screen Class Colour Constants
 
 | Constant Name  | Constant Value |

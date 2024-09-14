@@ -9,5 +9,6 @@ This page provides helpful information on using the Urwid library for developing
 * [Urwid Homepage](https://urwid.org/)
 * [Urwid Tutorial](https://urwid.org/tutorial/index.html)
 * [Urwid Manual](https://urwid.org/manual/index.html)
+  - [Encoding including Unicode](https://urwid.org/manual/encodings.html)
   - [Foreground and Background Settings](https://urwid.org/manual/displayattributes.html#foreground-background)
   - [Widgets](https://urwid.org/manual/widgets.html)

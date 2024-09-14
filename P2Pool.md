@@ -6,6 +6,7 @@ The shell script below can be used to start the P2Pool daemon. A few points abou
 * Substitute your own Monero wallet address for the *WALLET* variable
 * The *MONERO_NODE* is the IP of a machine that hosts the Monero Blockchain i.e. runs the *monerod* daemon
 * The *ZMQ_PORT* and *RPC_PORT* need to match what the *monerod* daemon's configuration
+* The *P2P_DIR* is the directory where you have the P2Pool software installed
 
 ```
 #!/bin/bash

@@ -47,6 +47,8 @@ I was unable to install this software. *pip install npyscreen* failed with a the
 
 # Asciimatics
 
+After spending some time evaluating *Asciimatics* I found the lack of concrete documentation to be failing. I also found the overall architecture to be confusing, unclear, and not supportive of object oriented design. I've ruled it out and am moving on to the next library for console based UI development.
+
 ## Links
 
 * My [Asciimatics](/NadimGhaznavi/kb/wiki/Asciimatics) Wiki Page

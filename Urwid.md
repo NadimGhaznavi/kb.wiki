@@ -7,5 +7,6 @@ This page provides helpful information on using the Urwid library for developing
 # Links
 
 * [Urwid Homepage](https://urwid.org/)
-* [Foreground and Background Settings](https://urwid.org/manual/displayattributes.html#foreground-background)
 * [Urwid Tutorial](https://urwid.org/tutorial/index.html)
+* [Urwid Manual](https://urwid.org/manual/index.html)
+** [Foreground and Background Settings](https://urwid.org/manual/displayattributes.html#foreground-background)

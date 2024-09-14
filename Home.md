@@ -42,12 +42,13 @@
 
 ### Cryptocurrency
 
+* [Building a Monero XMR Mining Rig](/NadimGhaznavi/kb/wiki/Building-A-XMR-Mining-Rig)
 * [Cryptocurrency Glossary](/NadimGhaznavi/kb/wiki/Cryptocurrency-Glossary)
 * [CryptoNote](/NadimGhaznavi/kb/wiki/CryptoNote) - Monero XMR transaction privacy
-* [Building a Monero XMR Mining Rig](/NadimGhaznavi/kb/wiki/Building-A-XMR-Mining-Rig)
 * [Haveno](/NadimGhaznavi/kb/wiki/Haveno) - A decentralized exchange platform based on Monero XMR
-* [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
 * [monerod](/NadimGhaznavi/kb/wiki/Monero-Blockchain-Daemon) - Monero Blockchain Daemon
+* [P2Pool](/NadimGhaznavi/kb/wiki/P2Pool) - Decentralized Pool Mining for Monero
+* [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
 
 ### HOWTOs
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)

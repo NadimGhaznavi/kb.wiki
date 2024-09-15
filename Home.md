@@ -25,6 +25,7 @@
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)
 * [Unit Testing With Python](/NadimGhaznavi/kb/wiki/Unit-Testing-With-Python)
+* [Urwid](/NadimGhaznavi/kb/wiki/Urwid) - Console based UI library
 
 ### Linux
 * [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)

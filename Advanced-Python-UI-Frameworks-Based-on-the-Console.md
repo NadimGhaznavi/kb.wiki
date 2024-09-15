@@ -8,7 +8,6 @@ The following topics are covered within the scope of this document:
 * Npyscreen: A widget library and application framework. 
 * Asciimatics: A library for building animated text-based graphics and visual effects.
 * Prompt Toolkit: A library for building interactive command-line applications with features like syntax highlighting and autocompletion.
-* Cursive: A lightweight and flexible library for creating console-based user interfaces.
 * Urwid: A library for creating text-based user interfaces in Python.
 
 Each section will provide an overview of the framework, discuss its key features, and share valuable tips and examples to help you get started on your console-based development journey.
@@ -56,6 +55,8 @@ After spending some time evaluating *Asciimatics* I found the lack of concrete d
 * [Asciimatics Introduction](https://pypi.org/project/asciimatics/)
 
 # Urwid
+
+Urwid is less of a library for building UIs and more of a construction set. It falls between a full-blown UI library like tkinter and curses. So far, I'm liking it. I believe it will meet my requirements for console based, Python UI development.
 
 ## Links
 

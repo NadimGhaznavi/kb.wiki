@@ -1,4 +1,15 @@
-# Backup a MongoDb Collection
+# Installing MongoDB Community Edition
+```
+sudo apt-get install gnupg curl
+curl -fsSL https://www.mongodb.org/static/pgp/server-7.0.asc | \
+   sudo gpg -o /usr/share/keyrings/mongodb-server-7.0.gpg \
+   --dearmor
+echo "deb [ signed-by=/usr/share/keyrings/mongodb-server-7.0.gpg ] http://repo.mongodb.org/apt/debian bookworm/mongodb-org/7.0 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-7.0.list
+sudo apt-get update
+sudo apt-get install -y mongodb-org
+```
+
+# Backup a MongoDB Collection
 ```
 $ mongodump -d dev_db -c job_search 
 2024-07-12T04:26:10.745-0400	writing dev_db.job_search to dump/dev_db/job_search.bson
@@ -6,7 +17,7 @@ $ mongodump -d dev_db -c job_search
 $
 ```
 
-# Restore a MongoDb Collection
+# Restore a MongoDB Collection
 ```
 $ mongorestore -d prod_db job_search.bson 
 2024-07-12T04:30:51.061-0400	checking for collection data in job_search.bson
@@ -73,7 +84,7 @@ except Exception as e:
     print(e)
 ```
 
-# Backup a MongoDb Database
+# Backup a MongoDB Database
 ```
 mongodump
 ```

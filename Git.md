@@ -10,7 +10,7 @@ git push --set-upstream origin main
 
 An example showing the cloning command to snap a copy of the xmrig/xmrig Github repository.
 ```
-git clone https://github.com/xmrig/xmrig
+git clone git@github.com:NadimGhaznavi/db4e
 ```
 
 # Configure a local repository to use SSH authentication with GitHub

@@ -1,7 +1,8 @@
 # Starting P2Pool
 
-The shell script below can be used to start the P2Pool daemon. A few points about the startup script
+The shell script below can be used to start the P2Pool daemon. A few points about the startup script:
 
+* **The script is not run directly, it's used by a systemd service**
 * It is configured to mine on the mini sidechain
 * Substitute your own Monero wallet address for the *WALLET* variable
 * The *MONERO_NODE* is the IP of a machine that hosts the Monero Blockchain i.e. runs the *monerod* daemon

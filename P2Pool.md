@@ -1,5 +1,97 @@
 # Starting P2Pool
 
+I authored the wrapper script to actually start P2Pool, but I found the solution to using a named pipe and P2Pool service definition in this [Reddit post](https://www.reddit.com/r/MoneroMining/comments/12w28m6/comment/jhffnn8/?utm_source=share&utm_medium=web2x&context=3&rdt=38081) by [Krewlar](https://www.reddit.com/user/krewlar/). Kudos to [Krewlar](https://www.reddit.com/user/krewlar/) for doing the heavy lifting for this solution.
+
+## Systemd Service Definitions to run P2Pool as a service
+
+This solution uses two distinct systemd files to start P2Pool.
+
+* A socket service that creates a named pipe. This pipe is used to interact with the daemon once it's running. By using this architecture, you can setup other processes (e.g. a cron script) to send commands to the P2Pool daemon while still running it as a service.
+* The actual P2Pool service definition. This definition does not start P2Pool directly, instead it calls a shell script (shown below) that passes in all the options used to start the P2Pool daemon.
+
+## The systemd p2pool.socket definition
+
+This file is installed in */etc/systemd/system* and is called *p2pool.socket*. A full listing of the file is shown below:
+
+```
+[Unit]
+Description=P2Pool Socket
+
+[Socket]
+ListenFIFO=/opt/prod/p2pool/p2pool.stdin
+RemoveOnStop=true
+
+[Install]
+WantedBy=sockets.target
+```
+
+## The systemd p2pool.service definition
+
+This file is installed in */etc/systemd/system* and is called *p2pool.service*. A full listing of the file is shown below:
+
+```
+[Unit]
+Description=P2Pool Full Node
+After=network.target p2pool.socket
+#Requires=monerod.service
+BindsTo=p2pool.socket
+
+[Service]
+StandardInput=socket
+Sockets=p2pool.socket
+WorkingDirectory=/opt/prod/p2pool/
+Type=simple
+Restart=always
+ExecStartPre=sysctl vm.nr_hugepages=3072
+ExecStart=/opt/prod/p2pool/start-p2pool-mini.sh
+TimeoutStopSec=60
+StandardOutput=file:/opt/prod/p2pool/p2pool.log
+StandardError=file:/opt/prod/p2pool/p2pool.err
+[Unit]
+Description=P2Pool Full Node
+After=network.target p2pool.socket
+#Requires=monerod.service
+BindsTo=p2pool.socket
+
+[Service]
+StandardInput=socket
+Sockets=p2pool.socket
+WorkingDirectory=/opt/prod/p2pool/
+Type=simple
+Restart=always
+ExecStartPre=sysctl vm.nr_hugepages=3072
+ExecStart=/opt/prod/p2pool/start-p2pool-mini.sh
+TimeoutStopSec=60
+StandardOutput=file:/opt/prod/p2pool/p2pool.log
+StandardError=file:/opt/prod/p2pool/p2pool.err
+
+[Install]
+WantedBy=multi-user.target
+
+[Install]
+WantedBy=multi-user.target
+```
+
+## Activing and Enabling the P2Pool Service
+
+To refresh systemd's configuration after creating the service and socket definitions use the command below:
+```
+sudo systemd daemon-reload
+```
+
+To have the P2Pool daemon automatically start at boot time use the command below:
+```
+sudo systemd enable p2pool.service
+```
+
+To actually start the service without rebooting use the command below:
+```
+sudo systemd start p2pool.service
+```
+chave the P2Pool service run at boot 
+
+## Shell Script to Start the P2Pool Daemon
+
 The shell script below can be used to start the P2Pool daemon. A few points about the startup script:
 
 * **The script is not run directly, it's used by a systemd service**
@@ -52,3 +144,4 @@ fi
 # Links
 
 * [P2Pool on GitHub](https://github.com/SChernykh/p2pool/blob/master/README.md)
+* [Krewlar's](https://www.reddit.com/user/krewlar/) [Reddit Post](https://www.reddit.com/r/MoneroMining/comments/12w28m6/comment/jhffnn8/?utm_source=share&utm_medium=web2x&context=3&rdt=38081) on setting the the P2Pool socket and service definitions

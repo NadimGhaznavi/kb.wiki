@@ -6,7 +6,7 @@ I authored the wrapper script to actually start P2Pool, but I found the solution
 
 This solution uses two distinct systemd files to start P2Pool.
 
-* A socket service that creates a named pipe. This pipe is used to interact with the daemon once it's running. By using this architecture, you can setup other processes (e.g. a cron script) to send commands to the P2Pool daemon while still running it as a service.
+* A socket service that creates a named pipe that connects the the P2Pool daemon's standard input. This pipe is used to interact with the daemon once it's running. By using this architecture, you can run processes (e.g. a cron script) to send commands to the P2Pool daemon while still running it as a service.
 * The actual P2Pool service definition. This definition does not start P2Pool directly, instead it calls a shell script (shown below) that passes in all the options used to start the P2Pool daemon.
 
 ## The systemd p2pool.socket definition

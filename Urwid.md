@@ -12,3 +12,4 @@ This page provides helpful information on using the Urwid library for developing
   - [Encoding including Unicode](https://urwid.org/manual/encodings.html)
   - [Foreground and Background Settings](https://urwid.org/manual/displayattributes.html#foreground-background)
   - [Widgets](https://urwid.org/manual/widgets.html)
+* [Urwid Reference](https://urwid.org/reference/index.html)

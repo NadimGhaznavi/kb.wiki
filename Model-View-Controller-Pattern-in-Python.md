@@ -14,7 +14,7 @@ MVC, which stands for Model-View-Controller, is a powerful software design patte
 * Represents the data and busienss logic of the application.
 * Manages the data, responds to queries, and updates the Controller about any changes.
 
-## view
+## View
 * Presents the data to the user and handles user interface interactions.
 * Receives input from users and sends it to the Controller for processing.
 

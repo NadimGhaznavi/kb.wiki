@@ -19,6 +19,7 @@
 * [Asciimatics](/NadimGhaznavi/kb/wiki/Asciimatics) - Console based UI library
 * [Advanced Python UI Frameworks Based on the Console](/NadimGhaznavi/kb/wiki/Advanced-Python-UI-Frameworks-Based-on-the-Console)
 * [Handling Floating Point Math with Python and MongoDb](/NadimGhaznavi/kb/wiki/Handling-Floating-Point-Math-with-Python-and-MongoDb)
+* [Model, View, Controller Pattern in Python](/NadimGhaznavi/kb/wiki/Model-View-Controller-Pattern-in-Python)
 * [Pygame](/NadimGhaznavi/kb/wiki/Pygame) - An advanced UI framework that is console based
 * [PyMongo](/NadimGhaznavi/kb/wiki/PyMongo) - Python library for accessing MongoDb
 * [Python BTrees](/NadimGhaznavi/kb/wiki/Python-BTrees)

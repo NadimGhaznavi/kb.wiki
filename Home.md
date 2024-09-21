@@ -24,6 +24,7 @@
 * [PyMongo](/NadimGhaznavi/kb/wiki/PyMongo) - Python library for accessing MongoDb
 * [Python BTrees](/NadimGhaznavi/kb/wiki/Python-BTrees)
 * [Python Generator Functions](/NadimGhaznavi/kb/wiki/Python-Generator-Functions)
+* [Python-sqlite3](/NadimGhaznavi/kb/wiki/Python-sqlite3) - Python's SQLite module
 * [Simplistic Decorator Pattern in Python](/NadimGhaznavi/kb/wiki/Simplistic-Decorator-Pattern-in-Python)
 * [Unit Testing With Python](/NadimGhaznavi/kb/wiki/Unit-Testing-With-Python)
 * [Urwid](/NadimGhaznavi/kb/wiki/Urwid) - Console based UI library

@@ -1,3 +1,9 @@
+# Installing the upnpc Utility
+```
+sudo apt install miniupnpc
+```
+# Triggering a Port Forwarding Rule on your Router
+
 Use the upnpc command to get your router to forward inbound traffic to a particular machine and port number without having to configure your router.
 
 ```

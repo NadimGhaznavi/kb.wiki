@@ -1,0 +1,6 @@
+# Dependencies
+
+The `hwloc15` library is required for XMRig. For Debian based systems use the command below to install the library.
+```
+sudo apt install hwloc15
+```

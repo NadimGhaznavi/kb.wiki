@@ -52,6 +52,7 @@
 * [monerod](/NadimGhaznavi/kb/wiki/Monero-Blockchain-Daemon) - Monero Blockchain Daemon
 * [P2Pool](/NadimGhaznavi/kb/wiki/P2Pool) - Decentralized Pool Mining for Monero
 * [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
+* [XMRig](/NadimGhaznavi/kb/wiki/XMRig) - Monero XMR mining software
 
 ### HOWTOs
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)

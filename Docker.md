@@ -66,9 +66,14 @@ docker exec -it xmrig-dev /bin/sh
 ```
 
 ## Run a container:
+```
 docker run -di --name flast101 alpine:latest
+```
+Where:
+```
 -d: detach
 -i: interactive
+```
 
 ## Create a Dockerfile
 

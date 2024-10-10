@@ -65,7 +65,10 @@ docker rmi <image-name>
 docker exec -it xmrig-dev /bin/sh
 ```
 
-# Create a new container
+## Run a container:
+docker run -di --name flast101 alpine:latest
+-d: detach
+-i: interactive
 
 ## Create a Dockerfile
 

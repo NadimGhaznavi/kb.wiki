@@ -95,4 +95,5 @@ docker push nadimdg/xmrig:autostart
 
 # Links
 
+* [Root Priviledges and Docker Containers](https://flast101.github.io/docker-privesc/) - Essential reading!
 * [Official Docker Images](https://hub.docker.com/search?image_filter=official&_gl=1*1rsl8ng*_ga*MTI2NjYzMTAwNC4xNzI4MzE1NTMx*_ga_XJWPQMJYHQ*MTcyODMxNTUzMC4xLjEuMTcyODMxNTY2MC4zNS4wLjA.)

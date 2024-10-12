@@ -26,7 +26,7 @@ mkdir -p /opt/prod/docker/scripts
 # Download the Alpine:Linux Docker image
 On the Docker host machine:
 ```
-sudo docker pull alpine-latest.
+sudo docker pull alpine-latest
 ```
 
 # Download the P2Pool Source Code from GitHub
@@ -66,4 +66,9 @@ docker run \
 Mark the script you just created as executible:
 ```
 sudo chmod 0755 /opt/prod/docker/scripts/start-p2pool-dev.sh
+```
+# Start the container
+Execute the command below, as the root user on the Docker host:
+```
+/opt/prod/docker/scripts/start-p2pool-dev.sh
 ```

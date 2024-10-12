@@ -112,10 +112,10 @@ As the root user, from within the Docker Container environment:
 cd /opt/p2pool/src/build
 make
 ```
-If you have a multi-core machine, you can speed up the compilation process by allocating more threads to the compile using the `-J` switch. The example below shows the same compile command, but includes `-J4` to make the compile use 4 threads whenever possible.
+If you have a multi-core machine, you can speed up the compilation process by allocating more threads to the compile using the `-j` switch. The example below shows the same compile command, but includes `-j4` to make the compile use 4 threads whenever possible.
 ```
 cd /opt/p2pool/src/build
-make -J4
+make -j4
 ```
 make
 ```

@@ -26,14 +26,14 @@ mkdir -p /opt/prod/docker/scripts
 # Download the Alpine:Linux Docker image
 On the Docker host machine:
 ```
-sudo docker pull alpine-latest
+sudo docker pull debian:latest
 ```
 
 # Download the P2Pool Source Code from GitHub
 As the *root* user on the Docker host machine.
 ```
 cd /opt/prod/docker
-git clone git@github.com:SChernykh/p2pool
+git clone --recursive git@github.com:SChernykh/p2pool
 ```
 You should see output like this:
 ```
@@ -45,10 +45,18 @@ remote: Total 10701 (delta 19), reused 47 (delta 14), pack-reused 10631 (from 1)
 Receiving objects: 100% (10701/10701), 230.49 MiB | 5.17 MiB/s, done.
 Resolving deltas: 100% (6776/6776), done.
 ```
-Rename the *p2pool* directory to *src* to reflect the fact that it  contains P2Pool source code, **not** runtime P2Pool binaries.
+-Except there will be a *LOT* more, because of all the third party software that the P2Pool software requires to build correctly. 
+
+Once that step is done rename the newly created *p2pool* directory to *src* to reflect the fact that it contains P2Pool source code, **not** runtime P2Pool binaries.
 ```
 mv /opt/prod/docker/p2pool /opt/prod/docker/src
+```
+Create a `p2pool` directory to hold the P2Pool source code.
+```
 mkdir /opt/prod/docker/p2pool
+```
+Move the P2Pool source code into the new directory:
+```
 mv /opt/prod/docker/src /opt/prod/docker/p2pool
 ```
 # Create a Shell Script to start the P2Pool Dev Container
@@ -57,18 +65,57 @@ As the root user, create a shell script called `start-p2pool-dev.sh` in the `/op
 #!/bin/bash
 docker run \
 	-rm \
-	-it \
-	--name="p2pool-dev" \
+	-di \
+	--name="p2pooldev" \
+        --hostname="p2pooldev" \
+        --domainname="osoyalce.com" \
 	-v /opt/prod/docker/p2pool:/opt/p2pool \
 	-v /opt/prod/docker/utils:/opt/utils \
-	alpine:latest
+	debian:latest
 ```
 Mark the script you just created as executible:
 ```
-sudo chmod 0755 /opt/prod/docker/scripts/start-p2pool-dev.sh
+sudo chmod 0755 /opt/prod/docker/scripts/start-p2pooldev.sh
 ```
-# Start the container
+# Start the Container
 Execute the command below, as the root user on the Docker host:
 ```
-/opt/prod/docker/scripts/start-p2pool-dev.sh
+/opt/prod/docker/scripts/start-p2pooldev.sh
+```
+
+# Get a Root Shell in the Container
+You can connect to the running container and open a shell by referencing it's name (as set by the `--name` switch of the `docker run...` command).
+```
+sudo docker exec -it p2pooldev /bin/bash
+```
+# Software Pre-Requisites for Compiling P2Pool
+Get a root shell inside the Docker Container for this step.
+
+You'll need to install additional software to build the P2Pool software. Get an root shell (see previous section on how to do this) within the container and use the apt command to install the required software:
+```
+sudo apt update
+sudp apt -y install vim cmake make gcc g++ build-essential libuv1-dev \
+  libzmq3-dev libsodium-dev libpgm-dev libnorm-dev libgss-dev \
+  libcurl4-openssl-dev libidn2-0-dev
+```
+# Create the P2Pool Software Build Environment
+As the root user, from within the Docker Container environment (not on the Docker host):
+```
+cd /opt/p2pool/src
+mkdir build
+cd build
+cmake ..
+```
+# Compile and Link the P2Pool Software
+As the root user, from within the Docker Container environment:
+```
+cd /opt/p2pool/src/build
+make
+```
+If you have a multi-core machine, you can speed up the compilation process by allocating more threads to the compile using the `-J` switch. The example below shows the same compile command, but includes `-J4` to make the compile use 4 threads whenever possible.
+```
+cd /opt/p2pool/src/build
+make -J4
+```
+make
 ```

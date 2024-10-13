@@ -12,7 +12,7 @@
 ### Git, GitHub and Jekyll
 * [Jekyll](/NadimGhaznavi/kb/wiki/Jekyll) - Static site generator
 * [GitHub](/NadimGhaznavi/kb/wiki/GitHub) - All things GitHub
-* [GitHub Flavored Markdown](https://docs.github.com/en/get-started/writing-on-github)
+* [GitHub Flavored Markdown](GitHub-Flavored-Markdown) - Used by GitHub Pages 
 * [Git](/NadimGhaznavi/kb/wiki/Git) - Version control
 
 ### Python

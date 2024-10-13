@@ -1,7 +1,16 @@
 # Table of Contents 
 * [Installing Docker](#installing-docker)
   * [Setup Access to the Docker Software repository](#setup-access-to-the-docker-software-repository)
-
+  * [Install the Docker Engine](#install-the-docker-engine)
+* [Pull a Container Image from DockerHub](#pull-a-container-image-from-dockerhub)
+* [Commit a Snapshot of a Running Container and Save it a Docker Image](#commit-a-snapshot-of-a-running-container-and-save-it-a-docker-image)
+* [List All Running Containers](#List-all-running-containers)
+* [List All Containers](#list-all-containers)
+* [Delete a Container](#delete-a-container)
+* [List all Docker Images](#List-all-docker-images)
+* [Delete a Docker Image](#delete-a-docker-image)
+* [Login to a Running Docker Container](#login-to-a-running-docker-container)
+* [Run a Container](#run-a-container)
 
 # Installing Docker
 ## Setup Access to the Docker Software repository
@@ -21,19 +30,17 @@ echo \
 sudo apt-get update
 ```
 
-# Install the Docker Engine
+## Install the Docker Engine
 ```
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
-# Pull a Container Image from Dockerhub
+# Pull a Container Image from DockerHub
 ```
 sudo docker pull debian
 ```
 
-# Docker Operations
-
-## Commit a snapshot of a running container and save it a docker image
+# Commit a Snapshot of a Running Container and Save it a Docker Image
 ```
 docker commit [container ID] [new image name]
 ```
@@ -42,36 +49,37 @@ E.g.
 docker commit busy_wiles nadimdg/xmrig:auto4
 ```
 
-## List all running containers
+# List All Running Containers
 ```
 docker ps
 ```
 
-## List all containers
+## List All Containers
 ```
 docker ps -a
 ```
 
-## Delete a container
+## Delete a Container
 ```
 docker rm <container-name>
 ```
 
-## List all docker images
+## List all Docker Images
 ```
 docker images
 ```
 
-## Delete a docker image
+## Delete a Docker Image
 ```
 docker rmi <image-name>
 ```
-## Login to a running docker container
+## Login to a Running Docker Container
 ```
 docker exec -it xmrig-dev /bin/sh
 ```
 
-## Run a container:
+## Run a Container
+This starts the container and detaches the process from it. 
 ```
 docker run -di --name flast101 alpine:latest
 ```

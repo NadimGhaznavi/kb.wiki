@@ -3,7 +3,7 @@
   * [Setup Access to the Docker Software repository](#setup-access-to-the-docker-software-repository)
   * [Install the Docker Engine](#install-the-docker-engine)
 * [Pull a Container Image from DockerHub](#pull-a-container-image-from-dockerhub)
-* [Commit a Snapshot of a Running Container and Save it a Docker Image](#commit-a-snapshot-of-a-running-container-and-save-it-a-docker-image)
+* [Create a Docker Image from a Running Container](#create-a-docker-image-from-a-running-container)
 * [List All Running Containers](#List-all-running-containers)
 * [List All Containers](#list-all-containers)
 * [Delete a Container](#delete-a-container)
@@ -11,6 +11,10 @@
 * [Delete a Docker Image](#delete-a-docker-image)
 * [Login to a Running Docker Container](#login-to-a-running-docker-container)
 * [Run a Container](#run-a-container)
+* [Create a Container from a Dockerfile](#Create-a-Container-from-a-dockerfile)
+  * [Create a Dockerfile](#create-a-dockerfile)
+* [Push a Docker image to DockerHub](#push-a-docker-image-to-dockerhub)
+* [Links](#links)
 
 # Installing Docker
 ## Setup Access to the Docker Software repository
@@ -40,7 +44,7 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin 
 sudo docker pull debian
 ```
 
-# Commit a Snapshot of a Running Container and Save it a Docker Image
+# Create a Docker Image from a Running Container
 ```
 docker commit [container ID] [new image name]
 ```
@@ -89,9 +93,9 @@ Where:
 -i: interactive
 ```
 
-## Create a Dockerfile
+# Create a Container from a Dockerfile
 
-TBD THIS DOESN'T WORK!!!!
+## Create a Dockerfile
 
 First create a docker file. An example is shown below:
 ```
@@ -102,20 +106,22 @@ CMD ["/bin/sh", "-c", "while true; do sleep 1; done"]
 ```
 Next create an image.
 ```
-mkdir xmrig-run
+sudo mkdir xmrig-run
 sudo docker build -t xmrig-run .
 ```
 Create a container and start it up.
 ```
-docker run -d xmrig-run
+sudo docker run -di xmrig-run
 ```
 
-# Push a Docker image to docker.hub
+# Push a Docker image to DockerHub
 ```
 docker push nadimdg/xmrig:autostart
 ```
 
 # Links
 
+* [Official Docker Documentation](https://docs.docker.com/reference/)
+  * [Dockerfile Reference](https://docs.docker.com/reference/dockerfile/)
 * [Root Priviledges and Docker Containers](https://flast101.github.io/docker-privesc/) - Essential reading!
 * [Official Docker Images](https://hub.docker.com/search?image_filter=official&_gl=1*1rsl8ng*_ga*MTI2NjYzMTAwNC4xNzI4MzE1NTMx*_ga_XJWPQMJYHQ*MTcyODMxNTUzMC4xLjEuMTcyODMxNTY2MC4zNS4wLjA.)

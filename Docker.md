@@ -1,6 +1,6 @@
 # Table of Contents 
 * [Installing Docker](#installing-docker)
-  * [Setup Access to the Docker Software repository](##setup-access-to-the-docker-software-repository)
+  * [Setup Access to the Docker Software repository](#setup-access-to-the-docker-software-repository)
 
 
 # Installing Docker

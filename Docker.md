@@ -11,8 +11,9 @@
 * [Delete a Docker Image](#delete-a-docker-image)
 * [Login to a Running Docker Container](#login-to-a-running-docker-container)
 * [Run a Container](#run-a-container)
-* [Create a Container from a Dockerfile](#Create-a-Container-from-a-dockerfile)
+* [Create a Container from a Dockerfile](#create-a-container-from-a-dockerfile)
   * [Create a Dockerfile](#create-a-dockerfile)
+  * [Create a Docker Image from a Dockerfile](#create-a-docker-image-from-a-dockerfile)
 * [Push a Docker image to DockerHub](#push-a-docker-image-to-dockerhub)
 * [Links](#links)
 
@@ -97,22 +98,31 @@ Where:
 
 ## Create a Dockerfile
 
-First create a docker file. An example is shown below:
+First create a docker file. An example is shown below, let's call it `p2pooldev.Dockerfile`.
 ```
-FROM alpine:latest
-RUN apk add --no-cache git 
-WORKDIR /
-CMD ["/bin/sh", "-c", "while true; do sleep 1; done"]
+FROM p2pool:built
+WORKDIR /opt/p2pool
+CMD ["/opt/p2pool/p2pool"]
 ```
-Next create an image.
+* The `FROM` keyword indicates which docker image the container is built from.
+* The `WORKDIR` keyword sets the *current working directory* for the `CMD`.
+* The `CMD` keyword holds the command to be executed. 
+
+Note that if the `CMD` requires arguments, then in the *Dockerfile* you must split the command and it's arguements as shown below:
 ```
-sudo mkdir xmrig-run
-sudo docker build -t xmrig-run .
+CMD ["/bin/ls", "-l", "-t", "-r"]
+
 ```
+## Create a Docker Image from a Dockerfile
+```
+docker build -f p2pooldev.Dockerfile -t sallykolodny/db4e:p2pooldev
+```
+Where
+* `-f` specifies a Dockerfile (i.e. p2pooldev.Dockerfile)
+* `-t` specifies the way to save the image
+
+The odd name is to align with a *Dockerhub* account where the account name is *sallykolodny*, the repository is called *db4e* and the version of the image is *p2pooldev*. By using such a name you can easily upload the image to Dockerhub after authenticating.
 Create a container and start it up.
-```
-sudo docker run -di xmrig-run
-```
 
 # Push a Docker image to DockerHub
 ```

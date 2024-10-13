@@ -1,7 +1,10 @@
 # Table of Contents 
-[Setup Access to the Docker Software repository](#Setup-access-to-the-docker-software-repository)
+* [Installing Docker](#installing-docker)
+  * [Setup Access to the Docker Software repository](##Setup-access-to-the-docker-software-repository)
 
-# Setup Access to the Docker Software repository
+
+# Installing Docker
+## Setup Access to the Docker Software repository
 ```
 # Add Docker's official GPG key:
 sudo apt-get update

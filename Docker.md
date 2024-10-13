@@ -1,5 +1,5 @@
 # Table of Contents 
-[Setup Access to the Docker Software repository](#Setup)
+[Setup Access to the Docker Software repository](#setup)
 
 # Setup Access to the Docker Software repository
 ```

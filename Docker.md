@@ -115,7 +115,7 @@ CMD ["/bin/ls", "-l", "-t", "-r"]
 ```
 ## Create a Docker Image from a Dockerfile
 ```
-docker build -f p2pooldev.Dockerfile -t sallykolodny/db4e:p2pooldev
+docker build -f p2pooldev.Dockerfile -t sallykolodny/db4e:p2pooldev .
 ```
 Where
 * `-f` specifies a Dockerfile (i.e. p2pooldev.Dockerfile)

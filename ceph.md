@@ -2,6 +2,31 @@
 
 This page provides handy information about ceph, a software based distributed, redundant storage solution. Much of the content here is taken directly from the [official ceph documentation](https://docs.ceph.com/en/mimic/)
 
+# Deploying ceph
+
+The deployment of ceph on bare metal can be broken down into three parts.
+
+1. Setting up a deployment jump machine i.e. installing *ceph-deploy*
+2. Configuring a storage cluster
+3. Configuring ceph clients
+
+## Installing ceph-deploy
+
+Add the release key:
+```
+wget -q -O- 'https://download.ceph.com/keys/release.asc' | sudo apt-key add -
+```
+
+Add the Ceph packages to your repository. Use the command below and replace {ceph-stable-release} with a stable Ceph release (e.g., luminous.) For example:
+```
+echo deb https://download.ceph.com/debian-{ceph-stable-release}/ $(lsb_release -sc) main | sudo tee /etc/apt/sources.list.d/ceph.list
+```
+Update your repository and install ceph-deploy:
+```
+sudo apt update
+sudo apt install ceph-deploy
+```
+
 # Cluster Map
 Ceph depends upon Ceph Clients and Ceph OSD Daemons having knowledge of the cluster topology, which is inclusive of 5 maps collectively referred to as the *Cluster Map*:
 

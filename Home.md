@@ -1,5 +1,6 @@
 ### Misc. Software Systems
 
+* [Ceph](/NadimGhaznavi/kb/wiki/ceph) - Distributed Software Storage Solution
 * [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container management
 * [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation server
 * [journalctl](/NadimGhaznavi/kb/wiki/journalctl) - Linux system log viewer

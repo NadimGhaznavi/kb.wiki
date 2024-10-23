@@ -66,7 +66,8 @@ kubeadm join 192.168.0.86:6443 --token 2vydns.rfgis26uvqjpa5w0 \
 ```
 # Links
 
-* [Official Kubernetes Documentation](https://kubernetes.io/docs/home/)
+## Official Kubernetes Documentation
+* [Official Kubernetes Documentation Homepage](https://kubernetes.io/docs/home/)
   * [Bootstrapping clusters with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/)
     * [Installing kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
   * Setup
@@ -76,3 +77,6 @@ kubeadm join 192.168.0.86:6443 --token 2vydns.rfgis26uvqjpa5w0 \
   * Reference
     * [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
 
+## 3rd Party Kubernetes Resources
+
+* [Kubernetes Networking Explained – Guide for Beginners](https://spacelift.io/blog/kubernetes-networking)

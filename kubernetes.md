@@ -39,7 +39,29 @@ Make sure the
 ```
 cat /etc/containerd/config.toml
 ```
+You should see something like the output below:
+```
+Your Kubernetes control-plane has initialized successfully!
 
+To start using your cluster, you need to run the following as a regular user:
+
+  mkdir -p $HOME/.kube
+  sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
+  sudo chown $(id -u):$(id -g) $HOME/.kube/config
+
+Alternatively, if you are the root user, you can run:
+
+  export KUBECONFIG=/etc/kubernetes/admin.conf
+
+You should now deploy a pod network to the cluster.
+Run "kubectl apply -f [podnetwork].yaml" with one of the options listed at:
+  https://kubernetes.io/docs/concepts/cluster-administration/addons/
+
+Then you can join any number of worker nodes by running the following on each as root:
+
+kubeadm join 192.168.0.86:6443 --token 2vydns.rfgis26uvqjpa5w0 \
+	--discovery-token-ca-cert-hash sha256:e7b36ec017e36e6fb6cf2829bfd4122c0877ba82cf4c62a08d5eac8036de96d3 
+```
 # Links
 
 * [Official Kubernetes Documentation](https://kubernetes.io/docs/home/)
@@ -51,3 +73,4 @@ cat /etc/containerd/config.toml
     * [Set Kubelet Parameters Via A Configuration File](https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/)
   * Reference
     * [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+

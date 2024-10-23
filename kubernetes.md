@@ -6,7 +6,7 @@ In the file `/etc/containerd/config.toml`, make sure the line:
 ```
 -is commented out (as shown above).
 
-Modify the `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf` file. Here's the updated, complete, file:
+Modify the `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf` file. Here's the updated and complete file:
 ```
 # Note: This dropin only works with kubeadm and kubelet v1.11+
 [Service]
@@ -47,7 +47,13 @@ Your Kubernetes control-plane has initialized successfully!
 
 To start using your cluster, you need to run the following as a regular user:
 
-  mkdir -p $HOME/.kube
+  mkdir -p $HOME/.kubeIn the file `/etc/containerd/config.toml`, make sure the line:
+```
+# disabled_plugins = ["cri"]
+```
+-is commented out (as shown above).
+
+
   sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config
   sudo chown $(id -u):$(id -g) $HOME/.kube/config
 

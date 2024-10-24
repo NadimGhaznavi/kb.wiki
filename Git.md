@@ -20,6 +20,11 @@ complain about missing dependencies in the *external* directory.
 ```
 git clone --recursive https://github.com/SChernykh/p2pool
 ```
+# Clone the Wiki site for a repository
+```
+git clone git@github.com:YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
+```
+
 # Configure a local repository to use SSH authentication with GitHub
 
 ```

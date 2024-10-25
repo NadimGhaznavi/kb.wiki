@@ -1,15 +1,18 @@
 ### Misc. Software Systems
 
-* [Ceph](/NadimGhaznavi/kb/wiki/ceph) - Distributed Software Storage Solution
-* [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container management
 * [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation server
 * [journalctl](/NadimGhaznavi/kb/wiki/journalctl) - Linux system log viewer
-* [Kubernetes](/NadimGhaznavi/kb/wiki/kubernetes) - Container orchestration
 * [Mermaid](/NadimGhaznavi/kb/wiki/mermaid) - JavaScript diagraming markup
 * [MongoDb](/NadimGhaznavi/kb/wiki/MongoDb) - MongoDb no SQL semi-structured database
 * [Rasa](/NadimGhaznavi/kb/wiki/Rasa) - ML and AI development framework
 * [Tilix](/NadimGhaznavi/kb/wiki/Tilix) - Terminal emulator
 * [VTune](/NadimGhaznavi/kb/wiki/VTune) - C/C++ code profiler
+
+### Cloud Computing
+* [Kubernetes](/NadimGhaznavi/kb/wiki/kubernetes) - Container orchestration
+* [Ceph](/NadimGhaznavi/kb/wiki/ceph) - Distributed Software Storage Solution
+* [Docker](/NadimGhaznavi/kb/wiki/Docker) - Container management
+* [Kubernetes Dashboard](https://github.com/kubernetes/dashboard?tab=readme-ov-file#installation)
 
 ### Git, GitHub and Jekyll
 * [Jekyll](/NadimGhaznavi/kb/wiki/Jekyll) - Static site generator

@@ -61,11 +61,12 @@ Note that the actual name will vary depending on your unique deployment.
 ## Reset the cluster
 ```
 kubeadm reset
+rm -rf /etc/cni/net.d
 ```
 
 ## Initialize the cluster
 ```
-sudo kubeadm init --service-dns-domain osoyalce.com
+sudo kubeadm init --pod-network-cidr=10.10.0.0/16 --apiserver-advertise-address=192.168.0.86
 ```
 You should see something like the output below:
 ```

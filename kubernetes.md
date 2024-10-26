@@ -4,7 +4,11 @@ In the file `/etc/containerd/config.toml`, make sure the line:
 ```
 # disabled_plugins = ["cri"]
 ```
--is commented out (as shown above).
+-is commented out (as shown above). As of the writing of this document, the installer references `registry.k8s.io/pause:3.8` and throws a warning about inconsistency of that version with that used by kubeadm. To resolve this, add the following lines to the same file:
+```
+[plugins."io.containerd.grpc.v1.cri"]
+  sandbox_image = "registry.k8s.io/pause:3.10"
+```
 
 Modify the `/usr/lib/systemd/system/kubelet.service.d/10-kubeadm.conf` file. Here's the updated and complete file:
 ```
@@ -64,6 +68,14 @@ Then you can join any number of worker nodes by running the following on each as
 kubeadm join 192.168.0.86:6443 --token 2vydns.rfgis26uvqjpa5w0 \
 	--discovery-token-ca-cert-hash sha256:e7b36ec017e36e6fb6cf2829bfd4122c0877ba82cf4c62a08d5eac8036de96d3 
 ```
+
+The next step involves choosing a networking framework for K8. I've chosen *calico*. You need to grab the `calico.yaml` file and then use it to select *calico* as the networking framework. Execute the commands below as the root user:
+```
+curl https://raw.githubusercontent.com/projectcalico/calico/v3.28.2/manifests/calico.yaml -O
+kubectl apply -f calico.yaml 
+```
+
+
 # Links
 
 ## Official Kubernetes Documentation

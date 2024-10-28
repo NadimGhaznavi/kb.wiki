@@ -87,7 +87,7 @@ kubectl apply -f calico.yaml
   * [Bootstrapping clusters with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/)
     * [Installing kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
   * Setup
-    * [Configuring each kubelet in your cluster using kubeadm)[https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/)
+    * [Configuring each kubelet in your cluster using kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/)
   * Tasks
     * [Set Kubelet Parameters Via A Configuration File](https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/)
     * Run Application

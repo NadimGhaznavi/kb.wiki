@@ -90,6 +90,8 @@ kubectl apply -f calico.yaml
     * [Configuring each kubelet in your cluster using kubeadm)[https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/kubelet-integration/)
   * Tasks
     * [Set Kubelet Parameters Via A Configuration File](https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/)
+    * Run Application
+      * [Run a Single-Instance Stateful Application](https://kubernetes.io/docs/tasks/run-application/run-single-instance-stateful-application/)
   * Reference
     * [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
 

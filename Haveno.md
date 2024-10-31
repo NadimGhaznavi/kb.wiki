@@ -1,4 +1,4 @@
-![Haveno Logo](/NadimGhaznavi/kb/img/haveno_logo_landscape.svg)
+![Haveno Logo](/NadimGhaznavi/kb/blob/main/img/haveno_logo_landscape.svg)
 
 # Links
 

@@ -2,10 +2,6 @@
 
 * [Jenkins](/NadimGhaznavi/kb/wiki/Jenkins) - Automation server
 * [journalctl](/NadimGhaznavi/kb/wiki/journalctl) - Linux system log viewer
-<<<<<<< HEAD
-* [Kubernetes](/NadimGhaznavi/kb/wiki/Kubernetes) - Container orchestration
-=======
->>>>>>> 42627ff73da1e0a1d255c691a4000f862c6017c8
 * [Mermaid](/NadimGhaznavi/kb/wiki/mermaid) - JavaScript diagraming markup
 * [MongoDb](/NadimGhaznavi/kb/wiki/MongoDb) - MongoDb no SQL semi-structured database
 * [Rasa](/NadimGhaznavi/kb/wiki/Rasa) - ML and AI development framework

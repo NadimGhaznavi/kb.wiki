@@ -1,4 +1,14 @@
-### Interactive Commands
+# Table of Contents
+
+* [Introduction and Scope](#introduction-and-scope)
+* [Interactive Commands](#interactive-commands)
+* [Links](#links)
+
+# Introduction and Scope
+
+This page has information about `monerod` the Monero XMR Blockchain Daemon.
+
+# Interactive Commands
 
 ```
 help
@@ -56,3 +66,8 @@ Commands:
   update (check|download)
   version
 ```
+
+# Links
+
+* [Monero Homepage](https://www.getmonero.org/)
+  * [Monero GUI Wallet Source Code](https://github.com/monero-project/monero-gui)

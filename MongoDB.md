@@ -89,6 +89,11 @@ except Exception as e:
 mongodump
 ```
 
+# Query MonngoDb Data by Date
+Example:
+```
+{ "doc_type": "share_found_event", "timestamp": { "$gte": ISODate("2024-09-01T00:00:00Z"), "$lt": ISODate("2024-11-01T00:00:00Z") } }
+```
 # Links
 
 * [MongoDB Homepage](https://www.mongodb.com/)

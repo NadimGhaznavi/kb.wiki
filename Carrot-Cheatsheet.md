@@ -21,9 +21,9 @@
   * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
   * [Cancellation Codes](#cancellation-codes)
 * [Makeup Classes](#makeup-classes)
+* [During Class](#during-class)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
-* [Account Checklist](#account-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
 
 # Introduction and Scope
@@ -124,6 +124,8 @@ For 20-minute or longer classes:
 # Makeup Classes
 * On the [class schedule](#class-schedule) page, a *Y* under the *MP* column indicates that the class is a makeup class of your regular or other students
 
+# During Class
+
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.
 * Check the [Daily Report Board](#daily-report-board)
@@ -138,7 +140,6 @@ You only have 30 seconds between back-to-back lessons. You need to prepare at th
 * For the fifth class, you will receive instructions for a student called *Jennifer*
 * See the [communicate directly with HQ](#communicate-directly-with-HQ) for the form to report emergency situations to HQ
 
-# Account Checklist
 ## Confirm Correct Timezone
 Occasionally HR will misconfigure the timezone for a teacher. The date and time for the Korean Standard Time are always correct.
   * On the left-hand navigation page, under *Schedule*, click on *My Schedule*

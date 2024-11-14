@@ -27,6 +27,8 @@
 * [Video Class Procedures](#video-class-procedures)
   * [Initiate a Video Class](#initiate-a-video-class)
   * [Auto-recording Starts](#auto-recording-starts)
+  * [Enable Computer Audio](#enable-computer-audio)
+  * [Click Share Screen](#click-share-screen)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -173,7 +175,13 @@ For 20-minute or longer classes:
 ## Auto-recording Starts
 * Auto recording is enabled, click *Got it*
 
-##
+## Enable Computer Audio
+* Click on the *Join with Computer Audio* button
+
+## Click Share Screen
+* To share a textbook, click *Share Screen*
+* Select the screen you want to share
+* Start sharing while you wait for your student to enter
 
 * End the meeting after each class
 

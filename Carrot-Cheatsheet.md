@@ -24,7 +24,7 @@
 * [During Class](#during-class)
   * [Enter Class Code](#enter-class-code)
   * [Write and Send Feedback](#write-and-send-feedback)
-  * [Save Class Progress on Tutor Memo)(#save-class-progress-on-tutor-memo)
+  * [Save Class Progress on Tutor Memo](#save-class-progress-on-tutor-memo)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)

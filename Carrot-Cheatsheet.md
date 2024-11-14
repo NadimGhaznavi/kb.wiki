@@ -116,6 +116,10 @@ For 20-minute or longer classes:
 ## Cancelling Because of a Technical Issue
 * [Communicate directly with HQ](#communicate-directly-with-hq) when cancelling because of a technical issue
 * You *MUST* include a screenshot showing the technical issue you are facing
+## Cancelations by Teacher
+* Due to illness or other reasons
+* Report this to your manager and/or on the [daily report board](#daily-report-board)
+* A *STC* code will be entered by your manager or HQ later
 
 ## Cancellation Codes
 * These are found on the [class schedule](#class-schedule) screen under the *Mark* column
@@ -125,6 +129,16 @@ For 20-minute or longer classes:
 * On the [class schedule](#class-schedule) page, a *Y* under the *MP* column indicates that the class is a makeup class of your regular or other students
 
 # During Class
+
+## Class Codes
+* In the *Marking* section:
+  * *OK*: Student attended class for more than 5 minutes
+  * *ET*: Ended early; student ended class immediately due to their own reason (e.g. illness, busy etc.)
+  * *NA*: Student didn't join class
+  * *PP*: Equipment malfunction; Class cancelled due to technical issues on the student or the teacher's end
+    * Refer to the [cancelling because of a technical issue](#cancelling-because-of-a-technical-issue) section
+  * *C*: Student asked for a cancellation in advance (do not call)
+    *If the student cancelled when you called them, enter *ET*.
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

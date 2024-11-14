@@ -13,11 +13,14 @@
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
   * [Communicating with Students](#communicating-with-students)
 * [Student Profile Page](#student-profile-page)
+  * [Preferred Class Style](#preferred-class-style)
+  * [Student Information](#student-information)
+  * [Tutor Memos](#tutor-memos)
+  * [Opening the Textbook](#opening-the-textbook)
 * [Cancellations](#cancellations)
   * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
 * [Makeup Classes](#makeup-classes)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
-  * Check the [Daily Report Board](#daily-report-board)
 * [Onboarding Checklist](#onboarding-checklist)
 * [Account Checklist](#account-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
@@ -31,6 +34,7 @@ This page is a quick reference guide to the teaching system used by Carrot. Carr
 * In the table:
   * The *Tutor Date/Time* shows the teacher's date and time for the class
   * The *Student Date/Time* Shows the student's date and time for the class
+
 ## Class Schedules in the Past
 The current date has an arrow on either side of it:
 * Click on the left arrow to access schedules in the past
@@ -82,6 +86,7 @@ For 20-minute or longer classes:
 * On the left-hand navigation pane, click on the *Daily Report Board*
 
 # Communication
+
 ## Communicate Directly with HQ
 * On the left-hand navigation pane, click on *Daily Report Board*
 * Click on the *Write* button in the bottom-right corner of the page to send a message to HQ
@@ -94,8 +99,19 @@ For 20-minute or longer classes:
 # Student Profile Page
 * On the [class schedule](#class-schedule) screen, click on the student's name to enter the student profile page
 * You can use this page to initiate a class as well
+## Preferred Class Style
+* This information is found on the [student-profile-page](#student-profile-page)
+## Student Information
+* This information is found on the [student-profile-page](#student-profile-page)
+## Tutor Memos
+* This information is found on the [student-profile-page](#student-profile-page)
+## Opening the Textbook
+* This information is found on the [student-profile-page](#student-profile-page)
+* Click the textbook name or the PDF button to open the assigned textbook
+* Students may have 1 or 2 sub textbooks, double check the correct book
 
 # Cancellations
+
 ## Cancelling Because of a Technical Issue
 * [Communicate directly with HQ](#communicate-directly-with-hq) when cancelling because of a technical issue
 * You *MUST* include a screenshot showing the technical issue you are facing
@@ -108,7 +124,8 @@ For 20-minute or longer classes:
 * On the [class schedule](#class-schedule) page, a *Y* under the *MP* column indicates that the class is a makeup class of your regular or other students
 
 # Beginning of Shift Checklist
-You only have 30 seconds between back-to-back lessons.
+You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.
+* Check the [Daily Report Board](#daily-report-board)
 * Have the student phone numbers ready
 * Have all of the Blue books opened and organized in order and set the correct page 
 

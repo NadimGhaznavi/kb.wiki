@@ -19,6 +19,7 @@
   * [Opening the Textbook](#opening-the-textbook)
 * [Cancellations](#cancellations)
   * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
+  * [Cancellation Codes](#cancellation-codes)
 * [Makeup Classes](#makeup-classes)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
 * [Onboarding Checklist](#onboarding-checklist)

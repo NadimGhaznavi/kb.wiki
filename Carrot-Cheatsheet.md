@@ -34,7 +34,7 @@
   * [Chat](#chat)
   * [Annotate Shared Screen](#annotate-shared-screen)
   * [End Meeting](#end-meeting)
-* [Group Virtual Class Policies]
+* [Group Virtual Class Policies](#group-virtual-class-policies)
 * [Carrot Level System](#carrot-level-system)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * [Video Checklist](#video-checklist)
@@ -232,6 +232,19 @@ You must submit monthly evaluations for every student who has done at least 30 m
 * Refer to the [Carrot Level System](#carrot-level-system) for scoring
 * If there is a comment box, w0rite a short comment
 * Click on either the *Temporary save* or *Submit* button
+
+# Carrot Level System
+Refer to the table below for student evaluation scores
+
+| CK Level | Level Description
+|----------|----------------------------------------------------------
+| L1       | Has some difficulty giving impromptu responses, is able to produce simple speech about familiar everyday life
+| L2       | Is able to convey messages with simple sentences and expressions but uses a limited range of complex structures
+| L3       | Is able to search information about familiar everyday topics and convey the main points, but may lose coherence
+| L4       | Is able to summarize the main ideas of what is said and repeat back. Furthmore develops topics by adding own ideas
+| L5       | Speaks fluently about topics related to his/her field and interests. Is able top explore resources available and clearly explains what is understood
+| L6       | Has a native-like English skill and is able to make a clear opinion and coherently provide evidence that supports main ideas
+| L7       | Has a native-like English skill. Is able to convey personal ideas and expresses them fluently without difficulty
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

@@ -37,28 +37,10 @@ The current date has an arrow on either side of it:
 * Click on the right arrow to access schedules in the future
 
 # Calling Policies
+* When calling, let the phone ring for a full 60 seconds
 
-## Calling Policy for Phone Classes
-For 10 and 15 minute classes:
-* Call three times, every two minutes
-For 20-minute or longer classes:
-* Call three times, every two minutes
-* Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
+# How to Organize a Feedback Window
 
-## Calling Policy for Video Classes
-For all class lengths:
-* Login to Zoom and click on the *Video Link* on the [class schedule](#class-schedule) page
-* Do not leave Zoom when calling a student
-* Do not call students whose number is '0', but wait for half the class length
-* End the meeting after each class
-For 10 and 15 minute classes:
-* Call three times, every three minutes using Bria
-For 20-minute or longer classes:
-* Call three times, every three minutes using Bria
-* Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
-
-
-# Initiating Classes
 ## Preparing for Classes
 You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
 
@@ -67,10 +49,33 @@ You have only 30 seconds between classes, so you'll need to be well organized at
 * Navigate to the [my schedule](#class-schedule) section
 * Start your Bria IP softphone
 * Under the *Phone/SMS* column, click on the *1st Copy* button
+
+### Calling Policy for Phone Classes
+For 10 and 15 minute classes:
+* Call three times, every two minutes
+For 20-minute or longer classes:
+* Call three times, every two minutes
+* Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
+
 ## Initiate a Video Class
 * Navigate to the [my schedule](#class-schedule) section
 * Under the *Phone/SMS* column, click on the *Video Link* button; this will automatically launch the meeting with Zoom
 * If you are using Chrome, you will need to allow pop-ups
+* Do not leave Zoom when calling a student
+* End the meeting after each class
+
+### Calling Policy for Video Classes
+* Wait three minutes for the student to join the meeting
+* Do not call students whose number is '0', but wait for half the class length
+
+
+For 10 and 15 minute classes:
+* Call three times, every three minutes using Bria
+
+For 20-minute or longer classes:
+* Call three times, every three minutes using Bria
+* Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
+
 
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*

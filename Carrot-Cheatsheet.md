@@ -4,6 +4,9 @@
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
+* [Calling Policies](#calling-policies)
+  * [Calling Policy for Phone Classes](#calling-policies-for-phone-classes)
+  * [Calling Policy for Video Classes](#calling-policies-for-video-classes)
 * [Initiating Classes](#initiating-classes)
   * [Initiate an Audio Class](#initiate-an-audio-class)
   * [Initiate a Video Class](#initiate-a-video-class)
@@ -33,15 +36,41 @@ The current date has an arrow on either side of it:
 ## Class Schedules in the Future
 * Click on the right arrow to access schedules in the future
 
+# Calling Policies
+
+## Calling Policy for Phone Classes
+For 10 and 15 minute classes:
+* Call three times, every two minutes
+For 20-minute or longer classes:
+* Call three times, every two minutes
+* Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
+
+## Calling Policy for Video Classes
+For all class lengths:
+* Login to Zoom and click on the *Video Link* on the [class schedule](#class-schedule) page
+* Do not leave Zoom when calling a student
+* Do not call students whose number is '0', but wait for half the class length
+* End the meeting after each class
+For 10 and 15 minute classes:
+* Call three times, every three minutes using Bria
+For 20-minute or longer classes:
+* Call three times, every three minutes using Bria
+* Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
+
+
 # Initiating Classes
+## Preparing for Classes
+You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
+
 ## Initiate an Audio Class
+* Be sure to call students on time
 * Navigate to the [my schedule](#class-schedule) section
 * Start your Bria IP softphone
 * Under the *Phone/SMS* column, click on the *1st Copy* button
-* Be sure to call students on time. You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
 ## Initiate a Video Class
-
-# Initiate a Video Class
+* Navigate to the [my schedule](#class-schedule) section
+* Under the *Phone/SMS* column, click on the *Video Link* button; this will automatically launch the meeting with Zoom
+* If you are using Chrome, you will need to allow pop-ups
 
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*

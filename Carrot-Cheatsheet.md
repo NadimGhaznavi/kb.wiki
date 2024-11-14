@@ -16,9 +16,11 @@
   * [Student Information](#student-information)
   * [Tutor Memos](#tutor-memos)
   * [Opening the Textbook](#opening-the-textbook)
+* [Feedback Screen](#feedback-screen)
 * [Cancellations](#cancellations)
   * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
   * [Cancellation Codes](#cancellation-codes)
+  * [Student Cancellations](#student-cancellations)
 * [Makeup Classes](#makeup-classes)
 * [During Class](#during-class)
   * [Enter Class Code](#enter-class-code)
@@ -119,6 +121,8 @@ For 20-minute or longer classes:
 * Click the textbook name or the PDF button to open the assigned textbook
 * Students may have 1 or 2 sub textbooks, double check the correct book
 
+# Feedback Screen
+* You can access the student feeback screen from the 
 # Cancellations
 
 ## Cancelling Because of a Technical Issue
@@ -132,6 +136,15 @@ For 20-minute or longer classes:
 ## Cancellation Codes
 * These are found on the [class schedule](#class-schedule) screen under the *Mark* column
 * Do not call when cancellation codes (C or R) are entered in advance
+
+## Student Cancellations
+If you have a NA (student didn't show):
+* Navigate to the [my schedule](#class-schedule) screen
+* Click on *FB* button to open the feedback window
+* On the *Marking* section, select *NA*
+* Scroll down to the *Tutor Memo* section and click on the *NA* button again
+* Click on the *Save* button
+* Navigate back to the [my schedule](#class-schedule) screen and click on the *NA* button to send the student a SMS message
 
 # Makeup Classes
 * On the [class schedule](#class-schedule) page, a *Y* under the *MP* column indicates that the class is a makeup class of your regular or other students
@@ -156,6 +169,7 @@ For 20-minute or longer classes:
     * You *MUST* complete this section at latest by the end of your shift
 * Use *Original/Better* format
 * Leave simple words of encouragement and/or homework in the *Teacher's Comment* section
+* Be sure to click the *Send* button to actually send feedback
 
 ## Save Class Progress on Tutor Memo
 * *OK Class*

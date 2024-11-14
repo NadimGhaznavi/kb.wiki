@@ -26,6 +26,7 @@
   * [Write and Send Feedback](#write-and-send-feedback)
   * [Save Class Progress on Tutor Memo](#save-class-progress-on-tutor-memo)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
+  * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
 
@@ -166,6 +167,14 @@ You only have 30 seconds between back-to-back lessons. You need to prepare at th
 * Check the [Daily Report Board](#daily-report-board)
 * Have the student phone numbers ready
 * Have all of the Blue books opened and organized in order and set the correct page 
+
+## Video Checklist
+* Confirm camera quality
+* Confirm lighting
+* Set Carrot virtual background
+* Quiet work environment
+* Neat attire
+* Audio check
 
 # Onboarding Checklist
 * You will use Zoiper, not the Bria IP softphone during your training (limited licenses)

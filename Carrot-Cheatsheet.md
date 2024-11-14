@@ -188,11 +188,12 @@ For 20-minute or longer classes:
 * Click on the *Join with Computer Audio* button
 
 ## Click Share Screen
-* To share a textbook, click *Share Screen*
+* To share a textbook, click *Portion of screen*
   * You can open the textbook and the Feedback window together to type corrections and show them to your students at the same time
 * Select the screen you want to share
 * Start sharing while you wait for your student to enter
 * Use the Carrot virtual backgrounds for classes
+* Do *NOT* share the CTM as it can contain personal student information
 
 ## Mute Student Audio and Stop Student Sharing
 * You can mute student audio and stop their screen sharing by clicking on the Zoom participants button

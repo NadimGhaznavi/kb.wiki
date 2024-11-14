@@ -34,6 +34,8 @@
   * [Chat](#chat)
   * [Annotate Shared Screen](#annotate-shared-screen)
   * [End Meeting](#end-meeting)
+* [Group Virtual Class Policies]
+* [Carrot Level System](#carrot-level-system)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -207,6 +209,29 @@ For 20-minute or longer classes:
 
 ## End Meeting
 * End the meeting after each class, regardless of whether the student did or did not attend
+
+# Group Virtual Class Policies
+* Navigate to the [my schedule](#class-schedule) section
+* Under the *Class type* you will see a group icon i.e. a class with more than two students
+* Click the *Virtual Link* icon *ON TIME* to send a room link to all students
+* In the *Marking* section, click on *OK* if you were present until the end of class time regardless of students' attendence
+* Enter PP if you have a technical issue
+  * Send an SMS to inform the group
+  * See the [Cancelling Because of a Technical Issue](cancelling-because-of-a-technical-issue) section for information on communicating a technical issue to HQ
+* Student attendance check; enter OK or NA to reflect student attendance
+* Send correction feedback after class
+* Save the textbook name and page numbers in the *Tutor Memo* section
+
+# Monthly Evaluations
+You must submit monthly evaluations for every student who has done at least 30 minutes of class with you.
+* Click on the *Evaluation List* on the left-hand navigation menu
+* The evaluation list shows three weeks and
+* For evaluations due this week, go to the [student profile page](#student-profile-page) and click on the EV button
+* Submit only one EV for students taking multiple classes with a teacher
+* Check previous EV score, give a score for each criteria
+* Refer to the [Carrot Level System](#carrot-level-system) for scoring
+* If there is a comment box, w0rite a short comment
+* Click on either the *Temporary save* or *Submit* button
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

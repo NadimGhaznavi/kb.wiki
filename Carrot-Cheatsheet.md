@@ -3,7 +3,7 @@
 * [Introduction and Scope](#introduction-and-scope)
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
-  * [Class Schedules in the Future (#class-schedules-in-the-future)
+  * [Class Schedules in the Future](#class-schedules-in-the-future)
 * [Communication](#communication)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
 * Before Each Class Checklist

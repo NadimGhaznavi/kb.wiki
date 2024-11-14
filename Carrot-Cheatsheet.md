@@ -140,7 +140,7 @@ For 20-minute or longer classes:
   * *NA*: Student didn't join class
   * *PP*: Equipment malfunction; Class cancelled due to technical issues on the student or the teacher's end
     * Refer to the [cancelling because of a technical issue](#cancelling-because-of-a-technical-issue) section
-  * *C*: Student asked for a cancellation in advance (do not call)
+  * *C*: Student asked for a cancellation *IN ADVANCE* (do not call)
     *If the student cancelled when you called them, enter *ET*
 
 ## Write and Send Feedback
@@ -153,6 +153,13 @@ For 20-minute or longer classes:
 * Leave simple words of encouragement and/or homework in the *Teacher's Comment* section
 
 ## Save Class Progress on Tutor Memo
+* *OK Class*
+  * Write the textbook name and page numbers covered on that day
+  * If the student's book is *Daily Topic, Reuters News, Media Book* or *Free Talk*, write the topic name instead
+* *ET, NA, PP*
+  * Leave a short comment to describe the situation
+* *C*
+  * Leave a short comment with the date cancelled (by the student)
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

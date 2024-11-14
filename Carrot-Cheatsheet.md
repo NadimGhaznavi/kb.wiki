@@ -4,11 +4,10 @@
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
-* [Initiating Classes](#initiating-classes)
+* [Calling Policies](#calling-policies)
   * [Initiate an Audio Class](#initiate-an-audio-class)
-    * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
-  * [Initiate a Video Class](#initiate-a-video-class)
-    * [Calling Policy for Video Classes](#calling-policy-for-video-classes)
+  * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
+  * [Calling Policy for Video Classes](#calling-policy-for-video-classes)
 * [Communications](#communications)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
   * [Communicating with Students](#communicating-with-students)
@@ -25,6 +24,9 @@
   * [Enter Class Code](#enter-class-code)
   * [Write and Send Feedback](#write-and-send-feedback)
   * [Save Class Progress on Tutor Memo](#save-class-progress-on-tutor-memo)
+* [Video Class Procedures](#video-class-procedures)
+  * [Initiate a Video Class](#initiate-a-video-class)
+  * [Auto-recording Starts](#auto-recording-starts)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -56,7 +58,7 @@ You have only 30 seconds between classes, so you'll need to be well organized at
 # 60 Second Calling Policy
 * When calling, let the phone ring for a full 60 seconds
 
-# Initiating Classes
+# Calling Policies
 
 ## Initiate an Audio Class
 * Be sure to call students on time
@@ -70,13 +72,6 @@ For 10 and 15 minute classes:
 For 20-minute or longer classes:
 * Call three times, every two minutes
 * Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
-
-## Initiate a Video Class
-* Navigate to the [my schedule](#class-schedule) section
-* Under the *Phone/SMS* column, click on the *Video Link* button; this will automatically launch the meeting with Zoom
-* If you are using Chrome, you will need to allow pop-ups
-* Do not leave Zoom when calling a student
-* End the meeting after each class
 
 ### Calling Policy for Video Classes
 * Wait three minutes for the student to join the meeting
@@ -161,6 +156,26 @@ For 20-minute or longer classes:
   * Leave a short comment to describe the situation
 * *C*
   * Leave a short comment with the date cancelled (by the student)
+
+# Video Class Procedures
+* If a student does not show up, do not leave Zoom when calling them
+
+## Initiate a Video Class
+* Navigate to the [my schedule](#class-schedule) section
+* Under the *Phone/SMS* column, click on the *Video Link* button; this will automatically launch the meeting with Zoom
+  * A green pop-up (Link sent successfully) will appear
+  * Zoom should shart automatically
+  * If you are using Chrome, you will need to allow pop-ups
+* If you see *Check class date and time again*, then you are on the wrong date or time
+* If you see *Remove class code and try again*, you entered the class code before class, remove the code and click the link again
+* Do NOT click the link multiple times
+
+## Auto-recording Starts
+* Auto recording is enabled, click *Got it*
+
+##
+
+* End the meeting after each class
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

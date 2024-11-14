@@ -30,6 +30,9 @@
   * [Enable Computer Audio](#enable-computer-audio)
   * [Click Share Screen](#click-share-screen)
   * [Mute Student Audio and Stop Student Sharing](#mute-student-audio-and-stop-student-sharing)
+  * [Chat](#chat)
+  * [Annotate Shared Screen](#annotate-shared-screen)
+  * [End Meeting](#end-meeting)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -187,7 +190,15 @@ For 20-minute or longer classes:
 ## Mute Student Audio and Stop Student Sharing
 * You can mute student audio and stop their screen sharing by clicking on the Zoom participants button
 
-* End the meeting after each class
+## Chat
+* You can use the Zoom chat button to communicate with your student if you have sound or other technical issues
+* Chat can also be used to show new expresions
+
+## Annotate Shared Screen
+* Click on the Zoom *annotate* button to draw and or type on the shared screen
+
+## End Meeting
+* End the meeting after each class, regardless of whether the student did or did not attend
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

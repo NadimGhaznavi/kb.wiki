@@ -4,12 +4,11 @@
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
-* [Calling Policies](#calling-policies)
-  * [Calling Policy for Phone Classes](#calling-policies-for-phone-classes)
-  * [Calling Policy for Video Classes](#calling-policies-for-video-classes)
 * [Initiating Classes](#initiating-classes)
   * [Initiate an Audio Class](#initiate-an-audio-class)
+    * [Calling Policy for Video Classes](#calling-policies-for-video-classes)
   * [Initiate a Video Class](#initiate-a-video-class)
+    * [Calling Policy for Phone Classes](#calling-policies-for-phone-classes)
 * [Communication](#communication)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
     * Sending messages to HQ
@@ -36,13 +35,19 @@ The current date has an arrow on either side of it:
 ## Class Schedules in the Future
 * Click on the right arrow to access schedules in the future
 
-# Calling Policies
-* When calling, let the phone ring for a full 60 seconds
 
 # How to Organize a Feedback Window
+* Navigate to the [class schedule](#class-schedule) page
+* Under *F/B*, click on the *Write* button
 
-## Preparing for Classes
+# Preparing for Classes
 You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
+
+
+# 60 Second Calling Policy
+* When calling, let the phone ring for a full 60 seconds
+
+# Initiating Classes
 
 ## Initiate an Audio Class
 * Be sure to call students on time

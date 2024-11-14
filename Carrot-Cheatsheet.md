@@ -13,7 +13,9 @@
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
     * Sending messages to HQ
     * Messages from HQ
-* [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
+* [Cancellations](#cancellations)
+  * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
+* 
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * Check the [Daily Report Board](#daily-report-board)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -35,14 +37,12 @@ The current date has an arrow on either side of it:
 ## Class Schedules in the Future
 * Click on the right arrow to access schedules in the future
 
-
 # How to Organize a Feedback Window
 * Navigate to the [class schedule](#class-schedule) page
 * Under *F/B*, click on the *Write* button
 
 # Preparing for Classes
 You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
-
 
 # 60 Second Calling Policy
 * When calling, let the phone ring for a full 60 seconds
@@ -72,15 +72,11 @@ For 20-minute or longer classes:
 ### Calling Policy for Video Classes
 * Wait three minutes for the student to join the meeting
 * Do not call students whose number is '0', but wait for half the class length
-
-
 For 10 and 15 minute classes:
 * Call three times, every three minutes using Bria
-
 For 20-minute or longer classes:
 * Call three times, every three minutes using Bria
 * Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
-
 
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*
@@ -91,13 +87,23 @@ For 20-minute or longer classes:
 * Click on the *Write* button in the bottom-right corner of the page to send a message to HQ
 * Messages from HQ will be displayed on this page as well
 
-# Cancelling Because of a Technical Issue
+# Cancellations
+## Cancelling Because of a Technical Issue
 * [Communicate directly with HQ](#communicate-directly-with-hq] when cancelling because of a technical issue
 * You *MUST* include a screenshot showing the technical issue you are facing
+
+## Cancellation Codes
+* These are found on the [class schedule](#class-schedule) screen under the *Mark* column
+* Do not call when cancellation codes (C or R) are entered in advance
+
+# Makeup Classes
+
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons.
 * Have the student phone numbers ready
 * Have all of the Blue books opened and organized in order and set the correct page 
+
+
 
 # Onboarding Checklist
 * You will use Zoiper, not the Bria IP softphone during your training (limited licenses)

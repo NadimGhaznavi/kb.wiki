@@ -22,6 +22,9 @@
   * [Cancellation Codes](#cancellation-codes)
 * [Makeup Classes](#makeup-classes)
 * [During Class](#during-class)
+  * [Enter Class Code](#enter-class-code)
+  * [Write and Send Feedback](#write-and-send-feedback)
+  * [Save Class Progress on Tutor Memo)(#save-class-progress-on-tutor-memo)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
@@ -130,7 +133,7 @@ For 20-minute or longer classes:
 
 # During Class
 
-## Class Codes
+## Enter Class Code
 * In the *Marking* section:
   * *OK*: Student attended class for more than 5 minutes
   * *ET*: Ended early; student ended class immediately due to their own reason (e.g. illness, busy etc.)
@@ -138,7 +141,18 @@ For 20-minute or longer classes:
   * *PP*: Equipment malfunction; Class cancelled due to technical issues on the student or the teacher's end
     * Refer to the [cancelling because of a technical issue](#cancelling-because-of-a-technical-issue) section
   * *C*: Student asked for a cancellation in advance (do not call)
-    *If the student cancelled when you called them, enter *ET*.
+    *If the student cancelled when you called them, enter *ET*
+
+## Write and Send Feedback
+* Do not use emojis or special symbols
+* Write three to five corrections for each class (three are the minimum)
+  * These can consist of re-phrasing student work
+  * Use the *Temp.save* button if you don't have time to complete this section
+    * You *MUST* complete this section at latest by the end of your shift
+* Use *Original/Better* format
+* Leave simple words of encouragement and/or homework in the *Teacher's Comment* section
+
+## Save Class Progress on Tutor Memo
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons. You need to prepare at the beginning of your shift.

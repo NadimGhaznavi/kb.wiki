@@ -9,7 +9,7 @@
     * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
   * [Initiate a Video Class](#initiate-a-video-class)
     * [Calling Policy for Video Classes](#calling-policy-for-video-classes)
-* [Communication](#communication)
+* [Communications](#communications)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
   * [Communicating with Students](#communicating-with-students)
 * [Student Profile Page](#student-profile-page)
@@ -85,7 +85,7 @@ For 20-minute or longer classes:
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*
 
-# Communication
+# Communications
 
 ## Communicate Directly with HQ
 * On the left-hand navigation pane, click on *Daily Report Board*

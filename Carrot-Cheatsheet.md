@@ -13,9 +13,11 @@
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
     * Sending messages to HQ
     * Messages from HQ
+  * [Communicating with Students](#communicating-with-students)
+* [Student Profile Page](#student-profile-page)
 * [Cancellations](#cancellations)
   * [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
-* 
+* [Makeup Classes](#makeup-classes)
 * [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * Check the [Daily Report Board](#daily-report-board)
 * [Onboarding Checklist](#onboarding-checklist)
@@ -87,9 +89,17 @@ For 20-minute or longer classes:
 * Click on the *Write* button in the bottom-right corner of the page to send a message to HQ
 * Messages from HQ will be displayed on this page as well
 
+## Communicating with Students
+* On the [class schedule](#class-schedule) screen, click on the *Talk* button in the bottom-right corner of the screen to check for new messages from your students
+* Be sure to reply to any student messages
+
+# Student Profile Page
+* On the [class schedule](#class-schedule) screen, click on the student's name to enter the student profile page
+* You can use this page to initiate a class as well
+
 # Cancellations
 ## Cancelling Because of a Technical Issue
-* [Communicate directly with HQ](#communicate-directly-with-hq] when cancelling because of a technical issue
+* [Communicate directly with HQ](#communicate-directly-with-hq) when cancelling because of a technical issue
 * You *MUST* include a screenshot showing the technical issue you are facing
 
 ## Cancellation Codes
@@ -97,13 +107,12 @@ For 20-minute or longer classes:
 * Do not call when cancellation codes (C or R) are entered in advance
 
 # Makeup Classes
+* On the [class schedule](#class-schedule) page, a *Y* under the *MP* column indicates that the class is a makeup class of your regular or other students
 
 # Beginning of Shift Checklist
 You only have 30 seconds between back-to-back lessons.
 * Have the student phone numbers ready
 * Have all of the Blue books opened and organized in order and set the correct page 
-
-
 
 # Onboarding Checklist
 * You will use Zoiper, not the Bria IP softphone during your training (limited licenses)

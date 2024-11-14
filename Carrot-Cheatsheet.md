@@ -4,14 +4,17 @@
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
+* [Initiating Classes](#initiating-classes)
+  * [Initiate an Audio Class](#initiate-an-audio-class)
+  * [Initiate a Video Class](#initiate-a-video-class)
 * [Communication](#communication)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
     * Sending messages to HQ
     * Messages from HQ
-* Before Each Shift Checklist
+* [Cancelling Because of a Technical Issue](#cancelling-because-of-a-technical-issue)
+* [Beginning of Shift Checklist](#beginning-of-shift-checklist)
   * Check the [Daily Report Board](#daily-report-board)
-* Onboarding Checklist
-  * On the [Daily Report Board](#daily-report-board), Click on the *MUST READ for new teachers* button
+* [Onboarding Checklist](#onboarding-checklist)
 * [Account Checklist](#account-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
 
@@ -30,6 +33,16 @@ The current date has an arrow on either side of it:
 ## Class Schedules in the Future
 * Click on the right arrow to access schedules in the future
 
+# Initiating Classes
+## Initiate an Audio Class
+* Navigate to the [my schedule](#class-schedule) section
+* Start your Bria IP softphone
+* Under the *Phone/SMS* column, click on the *1st Copy* button
+* Be sure to call students on time. You have only 30 seconds between classes, so you'll need to be well organized at the beginning of your shift
+## Initiate a Video Class
+
+# Initiate a Video Class
+
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*
 
@@ -39,8 +52,24 @@ The current date has an arrow on either side of it:
 * Click on the *Write* button in the bottom-right corner of the page to send a message to HQ
 * Messages from HQ will be displayed on this page as well
 
+# Cancelling Because of a Technical Issue
+* [Communicate directly with HQ](#communicate-directly-with-hq] when cancelling because of a technical issue
+* You *MUST* include a screenshot showing the technical issue you are facing
+# Beginning of Shift Checklist
+You only have 30 seconds between back-to-back lessons.
+* Have the student phone numbers ready
+* Have all of the Blue books opened and organized in order and set the correct page 
+
+# Onboarding Checklist
+* You will use Zoiper, not the Bria IP softphone during your training (limited licenses)
+* On the [Daily Report Board](#daily-report-board), Click on the *MUST READ for new teachers* button
+* For the first three training classes, you will be working with real people
+* For the fourth class will be practice sessions with a situation
+* For the fifth class, you will receive instructions for a student called *Jennifer*
+* See the [communicate directly with HQ](#communicate-directly-with-HQ) for the form to report emergency situations to HQ
+
 # Account Checklist
 ## Confirm Correct Timezone
-Occasionally HR will misconfigure the timezone for a teacher. The date and time for the Korean Standard Time is always correct.
+Occasionally HR will misconfigure the timezone for a teacher. The date and time for the Korean Standard Time are always correct.
   * On the left-hand navigation page, under *Schedule*, click on *My Schedule*
   * You can see the date and time and timezone displayed above the table showing the teacher's schedule

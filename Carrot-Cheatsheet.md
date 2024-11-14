@@ -27,6 +27,7 @@
 * [Video Class Procedures](#video-class-procedures)
   * [Initiate a Video Class](#initiate-a-video-class)
   * [Auto-recording Starts](#auto-recording-starts)
+  * [Enable Timer](#enable-timer)
   * [Enable Computer Audio](#enable-computer-audio)
   * [Click Share Screen](#click-share-screen)
   * [Mute Student Audio and Stop Student Sharing](#mute-student-audio-and-stop-student-sharing)
@@ -178,6 +179,10 @@ For 20-minute or longer classes:
 
 ## Auto-recording Starts
 * Auto recording is enabled, click *Got it*
+
+## Enable Timer
+* Under the Zoom *General* settings, check the *Show meeting timers* checkbox
+* The timer is shown in the top right corner
 
 ## Enable Computer Audio
 * Click on the *Join with Computer Audio* button

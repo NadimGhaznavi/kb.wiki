@@ -11,8 +11,6 @@
     * [Calling Policy for Phone Classes](#calling-policies-for-phone-classes)
 * [Communication](#communication)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
-    * Sending messages to HQ
-    * Messages from HQ
   * [Communicating with Students](#communicating-with-students)
 * [Student Profile Page](#student-profile-page)
 * [Cancellations](#cancellations)

@@ -22,6 +22,7 @@
   * [Enter Class Code](#enter-class-code)
   * [Write and Send Feedback](#write-and-send-feedback)
   * [Save Class Progress on Tutor Memo](#save-class-progress-on-tutor-memo)
+* [Audio and Video Procedures](#audio-and-video-class-procedures)
 * [Audio Class Procedures](#audio-class-procedures)
   * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
   * [Initiate an Audio Class](#initiate-an-audio-class)
@@ -156,19 +157,25 @@ If you have a NA (student didn't show):
 * *C*
   * Leave a short comment with the date cancelled (by the student)
 
+# Audio and Video Class Procedures
+
+* Start your Bria IP softphone
+
 # Audio Class Procedures
 
 ## Calling Policy for Phone Classes
+* Allow the phone to ring a full 60 seconds.
+* Do not leave a message on voicemail.
 For 10 and 15 minute classes:
 * Call three times, every two minutes
 For 20-minute or longer classes:
 * Call three times, every two minutes
 * Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
+* Call using the *2nd Number* for the last try
 
 ## Initiate an Audio Class
 * Be sure to call students on time
 * Navigate to the [my schedule](#class-schedule) section
-* Start your Bria IP softphone
 * Under the *Phone/SMS* column, click on the *1st Copy* button
 
 # Video Class Procedures

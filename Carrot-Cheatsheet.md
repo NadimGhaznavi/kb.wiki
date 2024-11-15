@@ -5,6 +5,7 @@
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
 * [Communications](#communications)
+  * [Daily Report Board](#daily-report-board)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
   * [Communicating with Students](#communicating-with-students)
 * [Student Profile Page](#student-profile-page)
@@ -74,6 +75,9 @@ You have only 30 seconds between classes, so you'll need to be well organized at
 * On the left-hand navigation pane, click on the *Daily Report Board*
 
 # Communications
+
+## Daily Report Board
+* On the left-hand navigation pane, click on *Daily Report Board*
 
 ## Communicate Directly with HQ
 * On the left-hand navigation pane, click on *Daily Report Board*
@@ -160,6 +164,8 @@ If you have a NA (student didn't show):
 # Audio and Video Class Procedures
 
 * Start your Bria IP softphone
+* Start Zoom
+* Check the [Daily Report Board](#daily-report-board)
 
 # Audio Class Procedures
 
@@ -179,11 +185,18 @@ For 20-minute or longer classes:
 * Under the *Phone/SMS* column, click on the *1st Copy* button
 
 # Video Class Procedures
-* If a student does not show up, do not leave Zoom when calling them
+* If a student does not show up, do not leave Zoom when calling them.
+
+## Checklist for Video Classes
+In Zoom:
+* Confirm the camera quality and lighting.
+* Confirm audio is good and be sure to have a quiet work environment.
+* Set a Carrot background.
+* Make sure your appearance is neat and professional.
 
 ## Calling Policy for Video Classes
-* Wait three minutes for the student to join the meeting
-* Do not call students whose number is '0', but wait for half the class length
+* Wait three minutes for the student to join the meeting.
+* Do not call students whose number is '0', but wait for half the class length.
 For 10 and 15 minute classes:
 * Call three times, every three minutes using Bria
 For 20-minute or longer classes:
@@ -191,14 +204,19 @@ For 20-minute or longer classes:
 * Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
 
 ## Initiate a Video Class
-* Navigate to the [my schedule](#class-schedule) section
-* Under the *Phone/SMS* column, click on the *Video Link* button; this will automatically launch the meeting with Zoom
-  * A green pop-up (Link sent successfully) will appear
-  * Zoom should shart automatically
-  * If you are using Chrome, you will need to allow pop-ups
-* If you see *Check class date and time again*, then you are on the wrong date or time
-* If you see *Remove class code and try again*, you entered the class code before class, remove the code and click the link again
-* Do NOT click the link multiple times
+* Navigate to the [my schedule](#class-schedule) section.
+* Click on the student name to open the [student profile](#student-profile-page).
+* Click on the *mCat link* or *Virtual link*, a green pop-up with the message, "*Link sent successfully*" will appear.
+  * Do NOT click the link multiple times!
+* Zoom should should start automatically, otherwise click on the *Open Zoom Meetings* button in the pop-up window.
+* NOTE: If you are using Chrome, you will need to allow pop-ups.
+* If you see *Check class date and time again*, then you are on the wrong date or time.
+* If you see *Remove class code and try again*, you entered the class code before class, remove the code and click the link again.
+* Click the *Got it* button on the *This meeting is being recorded by the host or a participant* pop-up.
+* Click on the *Join with computer audio* button.
+* Click on the *Share Screen* button to share the textbook and the feedback page.
+* If needed, click on the *Unmute* button to ensure you are not muted.
+
 
 ## Auto-recording Starts
 * Auto recording is enabled, click *Got it*

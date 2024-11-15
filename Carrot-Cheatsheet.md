@@ -4,10 +4,6 @@
 * [Class Schedule](#class-schedule)
   * [Class Schedules in the Past](#class-schedules-in-the-past)
   * [Class Schedules in the Future](#class-schedules-in-the-future)
-* [Calling Policies](#calling-policies)
-  * [Initiate an Audio Class](#initiate-an-audio-class)
-  * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
-  * [Calling Policy for Video Classes](#calling-policy-for-video-classes)
 * [Communications](#communications)
   * [Communicate Directly with HQ](#communicate-directly-with-hq)
   * [Communicating with Students](#communicating-with-students)
@@ -26,7 +22,11 @@
   * [Enter Class Code](#enter-class-code)
   * [Write and Send Feedback](#write-and-send-feedback)
   * [Save Class Progress on Tutor Memo](#save-class-progress-on-tutor-memo)
+* [Audio Class Procedures](#audio-class-procedures)
+  * [Calling Policy for Phone Classes](#calling-policy-for-phone-classes)
+  * [Initiate an Audio Class](#initiate-an-audio-class)
 * [Video Class Procedures](#video-class-procedures)
+  * [Calling Policy for Video Classes](#calling-policy-for-video-classes)
   * [Initiate a Video Class](#initiate-a-video-class)
   * [Auto-recording Starts](#auto-recording-starts)
   * [Enable Timer](#enable-timer)
@@ -68,30 +68,6 @@ You have only 30 seconds between classes, so you'll need to be well organized at
 
 # 60 Second Calling Policy
 * When calling, let the phone ring for a full 60 seconds
-
-# Calling Policies
-
-## Initiate an Audio Class
-* Be sure to call students on time
-* Navigate to the [my schedule](#class-schedule) section
-* Start your Bria IP softphone
-* Under the *Phone/SMS* column, click on the *1st Copy* button
-
-### Calling Policy for Phone Classes
-For 10 and 15 minute classes:
-* Call three times, every two minutes
-For 20-minute or longer classes:
-* Call three times, every two minutes
-* Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
-
-### Calling Policy for Video Classes
-* Wait three minutes for the student to join the meeting
-* Do not call students whose number is '0', but wait for half the class length
-For 10 and 15 minute classes:
-* Call three times, every three minutes using Bria
-For 20-minute or longer classes:
-* Call three times, every three minutes using Bria
-* Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
 
 # Daily Report Board
 * On the left-hand navigation pane, click on the *Daily Report Board*
@@ -180,8 +156,32 @@ If you have a NA (student didn't show):
 * *C*
   * Leave a short comment with the date cancelled (by the student)
 
+# Audio Class Procedures
+
+## Calling Policy for Phone Classes
+For 10 and 15 minute classes:
+* Call three times, every two minutes
+For 20-minute or longer classes:
+* Call three times, every two minutes
+* Call a fourth time at the half-way mark, E.g. for a 20-minute class call at 10 minutes
+
+## Initiate an Audio Class
+* Be sure to call students on time
+* Navigate to the [my schedule](#class-schedule) section
+* Start your Bria IP softphone
+* Under the *Phone/SMS* column, click on the *1st Copy* button
+
 # Video Class Procedures
 * If a student does not show up, do not leave Zoom when calling them
+
+## Calling Policy for Video Classes
+* Wait three minutes for the student to join the meeting
+* Do not call students whose number is '0', but wait for half the class length
+For 10 and 15 minute classes:
+* Call three times, every three minutes using Bria
+For 20-minute or longer classes:
+* Call three times, every three minutes using Bria
+* Make a fourth call at the half-way mark, e.g. for a 30-minute class call at 15 mintues
 
 ## Initiate a Video Class
 * Navigate to the [my schedule](#class-schedule) section
@@ -286,3 +286,7 @@ You only have 30 seconds between back-to-back lessons. You need to prepare at th
 Occasionally HR will misconfigure the timezone for a teacher. The date and time for the Korean Standard Time are always correct.
   * On the left-hand navigation page, under *Schedule*, click on *My Schedule*
   * You can see the date and time and timezone displayed above the table showing the teacher's schedule
+
+# Links
+* [CTM Website](https://tctm.carrotenglish.kr/act/login)
+* [Carrot Teacher Guide](http://itm.carrotkr.com/main/systembookguide.html)

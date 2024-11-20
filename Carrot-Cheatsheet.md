@@ -44,6 +44,7 @@
   * [Video Checklist](#video-checklist)
 * [Onboarding Checklist](#onboarding-checklist)
   * [Confirm Correct Timezone](#confirm-correct-timezone)
+* [Links](#links)
 
 # Introduction and Scope
 This page is a quick reference guide to the teaching system used by Carrot. Carrot is a company based in South Korea that provides English as a Second Language (ESL) teaching services.

@@ -1,7 +1,14 @@
 # Table of Contents
 
-* [
-
+* [Introduction and Scope](#introduction-and-scope)
+* [Making a Connection with MongoClient](#making-a-connection-with-mongoclient)
+* [Retrieving a Collection](#getting-a-collection)
+* [A Document with a Current Timestamp](#a-document-with-a-current-timestamp)
+* [Inserting a Document](#inserting-a-document)
+* [Retrieving a Single Document with find_one](#retrieving-a-single-document-with-find_one)
+* [Querying for More Than One Document](#querying-for-more-than-one-document)
+* [Counting](#counting)
+* [Links](#links)
 
 # Introduction and Scope
 
@@ -28,7 +35,7 @@ Or use the MongoDB URI format:
 client = MongoClient("mongodb://localhost:27017/")
 ```
 
-# Getting a Collection
+# Retrieving a Collection
 
 A [collection](https://www.mongodb.com/docs/manual/core/databases-and-collections) is a group of documents stored in MongoDB, and can be thought of as roughly the equivalent of a table in a relational database. Getting a collection in PyMongo works the same as getting a database:
 
@@ -80,7 +87,7 @@ db.list_collection_names()
 ['posts']
 ```
 
-# Getting a Single Document With [find_one()]
+# Retrieving a Single Document With find_one
 
 (https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one)
 The most basic type of query that can be performed in MongoDB is [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one). This method returns a single document matching a query (or None if there are no matches). It is useful when you know there is only one matching document, or are only interested in the first match. Here we use [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one) to get the first document from the posts collection:

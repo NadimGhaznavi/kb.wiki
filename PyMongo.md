@@ -1,8 +1,13 @@
-### Introduction and Scope
+# Table of Contents
+
+* [
+
+
+# Introduction and Scope
 
 This document provides excerpts from the [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/). 
 
-### Making a Connection with MongoClient
+# Making a Connection with MongoClient
 
 The first step when working with PyMongo is to create a [MongoClient](https://pymongo.readthedocs.io/en/stable/api/pymongo/mongo_client.html#pymongo.mongo_client.MongoClient) to the running mongod instance. Doing so is easy:
 
@@ -23,7 +28,7 @@ Or use the MongoDB URI format:
 client = MongoClient("mongodb://localhost:27017/")
 ```
 
-### Getting a Collection
+# Getting a Collection
 
 A [collection](https://www.mongodb.com/docs/manual/core/databases-and-collections) is a group of documents stored in MongoDB, and can be thought of as roughly the equivalent of a table in a relational database. Getting a collection in PyMongo works the same as getting a database:
 
@@ -39,7 +44,7 @@ collection = db["test-collection"]
 
 An important note about collections (and databases) in MongoDB is that they are created lazily - none of the above commands have actually performed any operations on the MongoDB server. Collections and databases are created when the first document is inserted into them.
 
-### A Document with a Current Timestamp
+# A Document with a Current Timestamp
 
 Data in MongoDB is represented (and stored) using JSON-style documents. In PyMongo we use dictionaries to represent documents. As an example, the following dictionary might be used to represent a blog post:
 
@@ -55,7 +60,7 @@ post = {
 
 Note that documents can contain native Python types (like [datetime.datetime](https://docs.python.org/3/library/datetime.html#datetime.datetime) instances) which will be automatically converted to and from the appropriate [BSON](https://bsonspec.org/) types.
 
-### Inserting a Document
+# Inserting a Document
 
 To insert a document into a collection we can use the [insert_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.insert_one) method:
 
@@ -75,7 +80,7 @@ db.list_collection_names()
 ['posts']
 ```
 
-### Getting a Single Document With [find_one()]
+# Getting a Single Document With [find_one()]
 
 (https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one)
 The most basic type of query that can be performed in MongoDB is [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one). This method returns a single document matching a query (or None if there are no matches). It is useful when you know there is only one matching document, or are only interested in the first match. Here we use [find_one()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find_one) to get the first document from the posts collection:
@@ -113,7 +118,7 @@ If we try with a different author, like “Eliot”, we’ll get no result:
 posts.find_one({"author": "Eliot"})
 ```
 
-### Querying for More Than One Document
+# Querying for More Than One Document
 
 To get more than a single document as the result of a query we use the [find()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find) method. [find()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.find) returns a [Cursor](https://pymongo.readthedocs.io/en/stable/api/pymongo/cursor.html#pymongo.cursor.Cursor) instance, which allows us to iterate over all matching documents. For example, we can iterate over every document in the posts collection:
 
@@ -156,8 +161,7 @@ for post in posts.find({"author": "Mike"}):
  'text': 'Another post!'}
 ``````
 
-
-### Counting
+# Counting
 
 If we just want to know how many documents match a query we can perform a [count_documents()](https://pymongo.readthedocs.io/en/stable/api/pymongo/collection.html#pymongo.collection.Collection.count_documents) operation instead of a full query. We can get a count of all of the documents in a collection:
 
@@ -173,6 +177,6 @@ posts.count_documents({"author": "Mike"})
 2
 ```
 
-### Links
+# Links
 
 * [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/)

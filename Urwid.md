@@ -14,3 +14,4 @@ This page provides helpful information on using the Urwid library for developing
   - [Widgets](https://urwid.org/manual/widgets.html)
 * [Urwid Reference](https://urwid.org/reference/index.html)
 * [Urwid on GitHub](https://github.com/urwid/urwid)
+* [Tutorial: Building a StockTicker with Urwid](https://aranair.github.io/posts/2017/06/28/building-a-python-cli-stock-ticker-with-urwid/)

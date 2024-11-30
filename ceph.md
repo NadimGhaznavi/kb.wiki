@@ -1,3 +1,14 @@
+# Table of Contents
+
+* [Introduction and Scope](introduction-and-scope)
+* [Installing ceph](#installing-ceph)
+* [Cluster Map](#cluster-map)
+  * [The Object Storage Device Map](the-object-storage-device-map)
+  * [The Placement Group Map](#the-placement-group-map)
+  * [The CRUSH Map](#the-crush-map)
+  * [The MetaData Service Map](#the-metadata-service-map)
+* [Links](#links)
+
 # Introduction and Scope
 
 This page provides handy information about ceph, a software based distributed, redundant storage solution. Much of the content here is taken directly from the [official ceph documentation](https://docs.ceph.com/en/mimic/)
@@ -49,4 +60,7 @@ Each map maintains an iterative history of its operating state changes. Ceph Mon
 # Links
 
 * [Official Documentation Homepage](https://docs.ceph.com/en/mimic/)
-  * [Architecture](https://docs.ceph.com/en/mimic/architecture/)
+  * [Architecture](https://docs.ceph.com/en/mimic/architecture/)# Introduction and Scope
+
+This page provides handy information about ceph, a software based distributed, redundant storage solution. Much of the content here is taken directly from the [official ceph documentation](https://docs.ceph.com/en/mimic/)
+

@@ -7,14 +7,23 @@
   * [The Placement Group Map](#the-placement-group-map)
   * [The CRUSH Map](#the-crush-map)
   * [The MetaData Service Map](#the-metadata-service-map)
+* [Creating a New Storage Cluster](#creating-a-new-storage-cluster)
 * [Links](#links)
 
 # Introduction and Scope
 
 This page provides handy information about ceph, a software based distributed, redundant storage solution. Much of the content here is taken directly from the [official ceph documentation](https://docs.ceph.com/en/mimic/)
 
+# Installing ceph-deploy
+Check for the latest release on the [Ceph Releases(index)](https://docs.ceph.com/en/latest/releases/) page. As of 11/17/2024 it's *squid*.
+```
+echo deb https://download.ceph.com/debian-{ceph-stable-release}/ $(lsb_release -sc) main | sudo tee /etc/apt/sources.list.d/ceph.list
+
+echo deb https://download.ceph.com/debian-squid/ $(lsb_release -sc) main | sudo tee /etc/apt/sources.list.d/ceph.list
+```
+
 # Installing ceph
-As of the writing of this documentation *squid* is the name of the latest stable ceph release. Be sure to confirm that there isn't a more recent version if you are following this guide.
+As of the writing of this documentation, *squid* is the name of the latest stable ceph release. Be sure to confirm that there isn't a more recent version if you are following this guide.
 ```
 sudo apt install cephadm
 cephadm add-repo --release squid
@@ -56,6 +65,15 @@ ceph fs dump
 ```
 
 Each map maintains an iterative history of its operating state changes. Ceph Monitors maintain a master copy of the cluster map including the cluster members, state, changes, and the overall health of the Ceph Storage Cluster.
+
+# Creating a New Storage Cluster
+
+Assuming you have [installed ceph](#installing-ceph), then execute the commands below to create a new storage cluster. The command below specifies the new cluster's admin node.
+```
+mkdir /opt/prod/ceph
+cd /opt/prod/ceph
+ceph-deploy new paris.osoyalce.com
+```
 
 # Links
 

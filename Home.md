@@ -34,10 +34,6 @@
 * [Unit Testing With Python](/NadimGhaznavi/kb/wiki/Unit-Testing-With-Python)
 * [Urwid](/NadimGhaznavi/kb/wiki/Urwid) - Console based UI library
 
-### Linux
-* [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)
-* [Configuring a Persistent WiFi Connection using WPA Supplicant](/NadimGhaznavi/kb/wiki/Configuring-a-Persistent-WiFi-Connection-using-WPA-Supplicant)
-
 ### JavaScript
 * [ApexCharts](/NadimGhaznavi/kb/wiki/Apex-Charts) - JavaScript Charts
 
@@ -59,11 +55,14 @@
 * [RandomX](/NadimGhaznavi/kb/wiki/RandomX) - Monero XMR's proof-of-work algorithm
 * [XMRig](/NadimGhaznavi/kb/wiki/XMRig) - Monero XMR mining software
 
-### HOWTOs
+### Linux
+* [Enabling Huge Page Support in Grub](/NadimGhaznavi/kb/wiki/Enabling-Huge-Page-Support-in-Grub)
+* [Configuring a Persistent WiFi Connection using WPA Supplicant](/NadimGhaznavi/kb/wiki/Configuring-a-Persistent-WiFi-Connection-using-WPA-Supplicant)
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)
 * [upnpc](/NadimGhaznavi/kb/wiki/upnpc) - Configuring Port Forwarding on your Router
 * [List Files Installed Files for a Debian Package](NadimGhaznavi/kb/wiki/List-Files-Installed-Files-for-a-Debian-Package)
 * [HOWTO Enable and Disable the OS GUI](/NadimGhaznavi/kb/wiki/Howto-Enable-And-Disable-The-OS-GUI)
+* [HOWTO Disable Suspend and Hibernate](/NadimGhaznavi/kb/wiki/Howto-Disable-Suspend-and-Hibernate)
 
 ### ESL with Carrot
 * [Carrot Cheatsheet](/NadimGhaznavi/kb/wiki/Carrot-Cheatsheet)

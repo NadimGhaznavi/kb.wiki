@@ -1,4 +1,4 @@
-The command to list the files that have been installed on a Debian based system for any given package is shown below:
+The following command can be used to list all installed files for a specific package on a Debian-based system:
 
 ```
 dpkg -L <package-name>

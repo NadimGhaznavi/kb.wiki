@@ -5,11 +5,11 @@ systemctl get-default
 
 # Set a new default:
 ```
-systemctl set-default <new-default>
+systemctl set-default New_Default
 ```
--where *<new-default>* is:
+-where *New_Default* is one of the items in the table below:
 
-|Default           | Description         |
+|New Default       | Description         |
 |------------------|---------------------|
 |multi-user.target | Console interface   |
 |graphical.target  | Graphical interface |

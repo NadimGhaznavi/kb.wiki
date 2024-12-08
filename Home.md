@@ -63,6 +63,7 @@
 * [Create-A-Container-Running-XMRig](/NadimGhaznavi/kb/wiki/Deploy-xmrig-on-a-container)
 * [upnpc](/NadimGhaznavi/kb/wiki/upnpc) - Configuring Port Forwarding on your Router
 * [List Files Installed Files for a Debian Package](NadimGhaznavi/kb/wiki/List-Files-Installed-Files-for-a-Debian-Package)
+* [HOWTO Enable and Disable the OS GUI](NadimGhaznavi/kb/wiki/Howto-Enable-And-Disable-The-OS-GUI)
 
 ### ESL with Carrot
 * [Carrot Cheatsheet](/NadimGhaznavi/kb/wiki/Carrot-Cheatsheet)

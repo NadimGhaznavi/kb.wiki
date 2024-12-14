@@ -2,8 +2,6 @@
 
 * [Introduction and Scope](#introduction-and-scope)
 * [Systemd Service Definitions to run P2Pool as a service](#systemd-service-definitions-to-run-p2pool-as-a-service)
-  * [The systemd p2pool.socket definition](#the-systemd-p2pool.socket-definition)
-  * [The systemd p2pool.service definition](#the-systemd-p2pool.service-definition)
 * [Activating and Enabling the P2Pool Service](#activing-and-enabling-the-p2pool-service)
 * [Shell Script to Start the P2Pool Daemon](#shell-script-to-start-the-p2pool-daemon)
 * [Links](#links)

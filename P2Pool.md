@@ -1,8 +1,20 @@
-# Starting P2Pool
+# Table of Contents
+
+* [Introduction and Scope](#introduction-and-scope)
+* [Systemd Service Definitions to run P2Pool as a service](#systemd-service-definitions-to-run-p2pool-as-a-service)
+  * [The systemd p2pool.socket definition](#the-systemd-p2pool.socket-definition)
+  * [The systemd p2pool.service definition](#the-systemd-p2pool.service-definition)
+* [Activating and Enabling the P2Pool Service](#activing-and-enabling-the-p2pool-service)
+* [Shell Script to Start the P2Pool Daemon](#shell-script-to-start-the-p2pool-daemon)
+* [Links](#links)
+
+# Introduction and Scope
+
+This page documents the process of setting up P2Pool as a service with systemd.
 
 I authored the wrapper script to actually start P2Pool, but I found the solution to using a named pipe and P2Pool service definition in this [Reddit post](https://www.reddit.com/r/MoneroMining/comments/12w28m6/comment/jhffnn8/?utm_source=share&utm_medium=web2x&context=3&rdt=38081) by [Krewlar](https://www.reddit.com/user/krewlar/). Kudos to [Krewlar](https://www.reddit.com/user/krewlar/) for doing the heavy lifting for this solution.
 
-## Systemd Service Definitions to run P2Pool as a service
+# Systemd Service Definitions to run P2Pool as a service
 
 This solution uses two distinct systemd files to start P2Pool.
 
@@ -71,8 +83,7 @@ WantedBy=multi-user.target
 [Install]
 WantedBy=multi-user.target
 ```
-
-## Activing and Enabling the P2Pool Service
+# Activing and Enabling the P2Pool Service
 
 To refresh systemd's configuration after creating the service and socket definitions use the command below:
 ```
@@ -90,7 +101,7 @@ sudo systemd start p2pool.service
 ```
 chave the P2Pool service run at boot 
 
-## Shell Script to Start the P2Pool Daemon
+# Shell Script to Start the P2Pool Daemon
 
 The shell script below can be used to start the P2Pool daemon. A few points about the startup script:
 

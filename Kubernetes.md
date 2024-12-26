@@ -1,18 +1,16 @@
-# Table of Contents
+# Official Kubernetes Documentation
 
-* [Glossary](#Glossary)
-* [Links](#Links)
-
-# Links
-
-## Official Kubernetes Documentation
 * [Official Kubernetes Documentation Homepage](https://kubernetes.io/docs/home/)
+
 * [Bootstrapping clusters with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/)
   * [Installing kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/)
+
 * [Glossary](https://kubernetes.io/docs/reference/glossary)
+
 * Setup
   * [Configuring each kubelet in your cluster using kubeadm](https://kubernetes.io/docs/setup/production-
 environment/tools/kubeadm/kubelet-integration/)
+
 * Tasks
   * [Set Kubelet Parameters Via A Configuration File](https://kubernetes.io/docs/tasks/administer-cluster/kubelet-config-file/)
   * Configure Pods and Containers
@@ -26,11 +24,13 @@ environment/tools/kubeadm/kubelet-integration/)
       * [Installing Kubernetes with deployment tools](https://kubernetes.io/docs/setup/production-environment/tools/)
         * [Bootstrapping clusters with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/)
           * [Creating Highly Available Clusters with kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/high-availability/)
+
 * Reference
   * [Command line tool (kubectl)](https://kubernetes.io/docs/reference/kubectl/)
+
 * [Tutorials](https://kubernetes.io/docs/tutorials/)
   * [Hello MiniKube](https://kubernetes.io/docs/tutorials/hello-minikube/)
 
-## 3rd Party Kubernetes Resources
+# 3rd Party Kubernetes Resources
 
 * [Kubernetes Networking Explained – Guide for Beginners](https://spacelift.io/blog/kubernetes-networking)

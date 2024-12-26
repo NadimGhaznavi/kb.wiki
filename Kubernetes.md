@@ -3,17 +3,15 @@
 * [Clusters](#clusters)
   * [View Cluster Configuration](#view-cluster-configuration)
   * [View Cluster Events](#view-cluster-events)
-
 * [Deployments](#deployments)
   * [Create a New Deployment](#create-a-new-deployment)
   * [View Deployments](#view-deployments)
-
 * [Pods](#pods)
   * [View Pods](#view-pods)
-
 * [Containers](#containers)
   * [View Application Logs for a Container](#view-application-logs-for-a-container)
-
+* [Services](#services)
+  * [Expose a Pod Service](#expose-a-pod-service)
 * [Links](#links)
   * [Official Kubernetes Documentation](#official-kubernetes-documentation)
   * [Third Party Kubernetes Resources](#third-party-kubernetes-resources)
@@ -88,7 +86,38 @@ I1226 09:27:52.096278       1 log.go:195] Started UDP server on port  8081
 $ 
 ```
 
+# Services
+
+## Expose a Pod Service
+
+By default, a Pod is only accessible by its internal IP address within the Kubernetes cluster. To make a container accessible from outside the Kubernetes virtual network, you have to expose the Pod as a Kubernetes [service](https://kubernetes.io/docs/concepts/services-networking/service/).
+
+E.g.
 ```
+kubectl expose deployment hello-node --type=LoadBalancer --port=8080
+```
+The `--type=LoadBalancer` flag indicates that you want to expose your service outside of the cluster.
+
+In the example above, the application code inside the test image listens on TCP port 8080.
+
+## View Existing Services
+```
+kubectl get services
+```
+Sample output is shown below:
+```
+NAME         TYPE           CLUSTER-IP      EXTERNAL-IP   PORT(S)          AGE
+hello-node   LoadBalancer   10.97.165.202   <pending>     8080:30713/TCP   47s
+kubernetes   ClusterIP      10.96.0.1       <none>        443/TCP          10h
+```
+On cloud providers that support load balancers, an external IP address would be provisioned to access the Service. On minikube, the LoadBalancer type makes the Service accessible through the minikube service command.
+
+Run the following command:
+```
+minikube service hello-node
+```
+This opens up a browser window that serves your app and shows the app's response.
+
 
 
 # Links

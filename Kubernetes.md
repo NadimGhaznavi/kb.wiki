@@ -1,6 +1,6 @@
 # Table of Contents
 
-* [Glossary])(#Glossary)
+* [Glossary](#Glossary)
 * [Links](#Links)
 
 # Links

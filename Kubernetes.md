@@ -1,4 +1,75 @@
-# Official Kubernetes Documentation
+# Table of Contents
+
+* [Clusters](#clusters)
+  * [View Cluster Configuration](#view-cluster-configuration)
+  * [View Cluster Events](#view-cluster-events)
+
+* [Deployments](#deployments)
+  * [Create a New Deployment](#create-a-new-deployment)
+  * [View Deployments](#view-deployments)
+
+* [Pods](#pods)
+  * [View Pods](#view-pods)
+
+* [Links](#links)
+  * [Official Kubernetes Documentation](#official-kubernetes-documentation)
+  * [Third Party Kubernetes Resources](#third-party-kubernetes-resources)
+
+# Clusters
+
+## View Cluster Configuration
+```
+kubectl config view
+```
+
+## View Cluster Events
+```
+kubectl get events
+```
+Sample output is shown below:
+```
+LAST SEEN   TYPE     REASON              OBJECT                             MESSAGE
+16m         Normal   Scheduled           pod/hello-node-66d457cb86-s4kcw    Successfully assigned default/hello-node-66d457cb86-s4kcw to minikube
+16m         Normal   Pulling             pod/hello-node-66d457cb86-s4kcw    Pulling image "registry.k8s.io/e2e-test-images/agnhost:2.39"
+16m         Normal   Pulled              pod/hello-node-66d457cb86-s4kcw    Successfully pulled image "registry.k8s.io/e2e-test-images/agnhost:2.39" in 14.459s (14.459s including waiting). Image size: 126872991 bytes.
+16m         Normal   Created             pod/hello-node-66d457cb86-s4kcw    Created container agnhost
+16m         Normal   Started             pod/hello-node-66d457cb86-s4kcw    Started container agnhost
+16m         Normal   SuccessfulCreate    replicaset/hello-node-66d457cb86   Created pod: hello-node-66d457cb86-s4kcw
+16m         Normal   ScalingReplicaSet   deployment/hello-node              Scaled up replica set hello-node-66d457cb86 to 1
+```
+# Deployments
+
+## Create a New Deployment
+The command below shows how to run a test container image that includes a web server.
+```
+kubectl create deployment hello-node --image=registry.k8s.io/e2e-test-images/agnhost:2.39 -- /agnhost netexec --http-port=8080
+```
+
+## View Deployments
+```
+kubectl get deployments
+```
+Sample output is shown below:
+```
+NAME         READY   UP-TO-DATE   AVAILABLE   AGE
+hello-node   1/1     1            1           1m
+```
+
+# Pods
+
+## View Pods
+```
+kubectl get pods
+```
+Sample output is shown below:
+```
+NAME                          READY   STATUS    RESTARTS   AGE
+hello-node-66d457cb86-s4kcw   1/1     Running   0          14m
+```
+
+# Links
+
+## Official Kubernetes Documentation
 
 * [Official Kubernetes Documentation Homepage](https://kubernetes.io/docs/home/)
 
@@ -31,6 +102,6 @@ environment/tools/kubeadm/kubelet-integration/)
 * [Tutorials](https://kubernetes.io/docs/tutorials/)
   * [Hello MiniKube](https://kubernetes.io/docs/tutorials/hello-minikube/)
 
-# 3rd Party Kubernetes Resources
+## Third Party Kubernetes Resources
 
 * [Kubernetes Networking Explained – Guide for Beginners](https://spacelift.io/blog/kubernetes-networking)

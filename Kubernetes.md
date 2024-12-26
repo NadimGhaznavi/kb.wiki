@@ -6,12 +6,15 @@
 * [Deployments](#deployments)
   * [Create a New Deployment](#create-a-new-deployment)
   * [View Deployments](#view-deployments)
+  * [Delete a Deployment](#delete-a-deployment)
 * [Pods](#pods)
   * [View Pods](#view-pods)
 * [Containers](#containers)
   * [View Application Logs for a Container](#view-application-logs-for-a-container)
 * [Services](#services)
   * [Expose a Pod Service](#expose-a-pod-service)
+  * [View Existing Services](#view-existing-services)
+  * [Delete a Pod Service](#delete-a-pod-service)
 * [Links](#links)
   * [Official Kubernetes Documentation](#official-kubernetes-documentation)
   * [Third Party Kubernetes Resources](#third-party-kubernetes-resources)
@@ -54,6 +57,10 @@ Sample output is shown below:
 ```
 NAME         READY   UP-TO-DATE   AVAILABLE   AGE
 hello-node   1/1     1            1           1m
+```
+## Delete a Deployment
+```
+kubectl delete deployment hello-node
 ```
 
 # Pods
@@ -118,7 +125,10 @@ minikube service hello-node
 ```
 This opens up a browser window that serves your app and shows the app's response.
 
-
+## Delete a Pod Service
+```
+kubectl delete service hello-node
+```
 
 # Links
 

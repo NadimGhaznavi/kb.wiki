@@ -11,6 +11,9 @@
 * [Pods](#pods)
   * [View Pods](#view-pods)
 
+* [Containers](#containers)
+  * [View Application Logs for a Container](#view-application-logs-for-a-container)
+
 * [Links](#links)
   * [Official Kubernetes Documentation](#official-kubernetes-documentation)
   * [Third Party Kubernetes Resources](#third-party-kubernetes-resources)
@@ -66,6 +69,27 @@ Sample output is shown below:
 NAME                          READY   STATUS    RESTARTS   AGE
 hello-node-66d457cb86-s4kcw   1/1     Running   0          14m
 ```
+
+# Containers
+
+## View Application Logs for a Container
+```
+kubectl logs <pod-name>
+```
+E.g.
+```
+$ kubectl get pods
+NAME                          READY   STATUS    RESTARTS   AGE
+hello-node-66d457cb86-s4kcw   1/1     Running   0          23m
+
+$ kubectl logs hello-node-66d457cb86-s4kcw
+I1226 09:27:52.095289       1 log.go:195] Started HTTP server on port 8080
+I1226 09:27:52.096278       1 log.go:195] Started UDP server on port  8081
+$ 
+```
+
+```
+
 
 # Links
 

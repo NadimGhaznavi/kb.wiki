@@ -11,6 +11,7 @@
   * [View Pods](#view-pods)
 * [Containers](#containers)
   * [View Application Logs for a Container](#view-application-logs-for-a-container)
+  * [View Container Details](#view-container-details)
 * [Services](#services)
   * [Expose a Pod Service](#expose-a-pod-service)
   * [View Existing Services](#view-existing-services)
@@ -91,6 +92,66 @@ $ kubectl logs hello-node-66d457cb86-s4kcw
 I1226 09:27:52.095289       1 log.go:195] Started HTTP server on port 8080
 I1226 09:27:52.096278       1 log.go:195] Started UDP server on port  8081
 $ 
+```
+
+## View Container Details
+```
+kubectl describe <pod>
+```
+Sample output is shown below:
+```
+Name:             kubernetes-bootcamp-68cfbdbb99-vzvbg
+Namespace:        default
+Priority:         0
+Service Account:  default
+Node:             minikube/192.168.49.2
+Start Time:       Thu, 26 Dec 2024 19:43:12 -0500
+Labels:           app=kubernetes-bootcamp
+                  pod-template-hash=68cfbdbb99
+Annotations:      <none>
+Status:           Running
+IP:               10.244.0.9
+IPs:
+  IP:           10.244.0.9
+Controlled By:  ReplicaSet/kubernetes-bootcamp-68cfbdbb99
+Containers:
+  kubernetes-bootcamp:
+    Container ID:   docker://bbe0842ba9b76b7db471675004f5b25cd8bde66469ff6be8f5ddf063d2dd5e4e
+    Image:          gcr.io/google-samples/kubernetes-bootcamp:v1
+    Image ID:       docker-pullable://gcr.io/google-samples/kubernetes-bootcamp@sha256:0d6b8ee63bb57c5f5b6156f446b3bc3b3c143d233037f3a2f00e279c8fcc64af
+    Port:           <none>
+    Host Port:      <none>
+    State:          Running
+      Started:      Fri, 27 Dec 2024 02:49:15 -0500
+    Last State:     Terminated
+      Reason:       Error
+      Exit Code:    143
+      Started:      Thu, 26 Dec 2024 19:43:42 -0500
+      Finished:     Thu, 26 Dec 2024 20:57:54 -0500
+    Ready:          True
+    Restart Count:  1
+    Environment:    <none>
+    Mounts:
+      /var/run/secrets/kubernetes.io/serviceaccount from kube-api-access-h2lwr (ro)
+Conditions:
+  Type                        Status
+  PodReadyToStartContainers   True 
+  Initialized                 True 
+  Ready                       True 
+  ContainersReady             True 
+  PodScheduled                True 
+Volumes:
+  kube-api-access-h2lwr:
+    Type:                    Projected (a volume that contains injected data from multiple sources)
+    TokenExpirationSeconds:  3607
+    ConfigMapName:           kube-root-ca.crt
+    ConfigMapOptional:       <nil>
+    DownwardAPI:             true
+QoS Class:                   BestEffort
+Node-Selectors:              <none>
+Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
+                             node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
+Events:                      <none>
 ```
 
 # Services

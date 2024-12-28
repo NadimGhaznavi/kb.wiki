@@ -12,6 +12,7 @@
 * [Containers](#containers)
   * [View Application Logs for a Container](#view-application-logs-for-a-container)
   * [View Container Details](#view-container-details)
+  * [Run a Command in a Container](#run-a-command-in-a-container)
 * [Services](#services)
   * [Expose a Pod Service](#expose-a-pod-service)
   * [View Existing Services](#view-existing-services)
@@ -152,6 +153,11 @@ Node-Selectors:              <none>
 Tolerations:                 node.kubernetes.io/not-ready:NoExecute op=Exists for 300s
                              node.kubernetes.io/unreachable:NoExecute op=Exists for 300s
 Events:                      <none>
+```
+
+## Run a Command in a Container
+```
+kubectl exec "$POD_NAME" -- <command>
 ```
 
 # Services

@@ -1,5 +1,8 @@
 # Table of Contents
 
+* [Deploying a K8 Cluster](#deploying-a-k8-cluster)
+  * [Pre-Requisites](#pre-requisites)
+    * [Enable IPv4 Packet Forwarding](#enable-ipv4-packet-forwarding)
 * [Clusters](#clusters)
   * [View Cluster Configuration](#view-cluster-configuration)
   * [View Cluster Events](#view-cluster-events)
@@ -20,6 +23,24 @@
 * [Links](#links)
   * [Official Kubernetes Documentation](#official-kubernetes-documentation)
   * [Third Party Kubernetes Resources](#third-party-kubernetes-resources)
+
+# Deploying a K8 Cluster
+
+## Pre-Requisites
+
+### Enable IPv4 Packet Forwarding
+
+Issue the commands below to enable IPv4 packet forwarding:
+```
+# sysctl params required by setup, params persist across reboots
+cat <<EOF | sudo tee /etc/sysctl.d/k8s.conf
+net.ipv4.ip_forward = 1
+EOF
+
+# Apply sysctl params without reboot
+sudo sysctl --system
+```
+
 
 # Clusters
 

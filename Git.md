@@ -1,3 +1,27 @@
+# Table of Contents
+
+* [Create a new local repository and sync it with a GitHub repository](#create-a-new-local-repository-and-sync-it-with-a-github-repository)
+* [Clone a repository](#clone-a-repository)
+* [Clone the Wiki site for a repository](#clone-the-wiki-site-for-a-repository)
+* [Configure a local repository to use SSH authentication with GitHub](#configure-a-local-repository-to-use-ssh-authentication-with-github)
+* [Print a list of repository changes](#print-a-list-of-repository-changes)
+  * [Undo Git changes](#undo-git-changes)
+
+# Print a list of repository changes
+```
+git log --oneline
+```
+This shows the commit message and the commit tag.
+
+## Undo Git changes
+```
+git checkout COMMIT-TAG
+```
+E.g.
+```
+git checkout a1e8fb5
+```
+
 # Create a new local repository and sync it with a GitHub repository
 ```
 git init

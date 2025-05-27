@@ -63,6 +63,7 @@
 * [List Files Installed Files for a Debian Package](NadimGhaznavi/kb/wiki/List-Files-Installed-Files-for-a-Debian-Package)
 * [HOWTO Enable and Disable the OS GUI](/NadimGhaznavi/kb/wiki/Howto-Enable-And-Disable-The-OS-GUI)
 * [HOWTO Disable Suspend and Hibernate](/NadimGhaznavi/kb/wiki/Howto-Disable-Suspend-and-Hibernate)
+* [HOWTO Create a Persistent Linux Swap File](/Nadimghaznavi/kb/wiki/Howto-Create-a-Persistent-Linux-Swap-File)
 
 ### ESL with Carrot
 * [Carrot Cheatsheet](/NadimGhaznavi/kb/wiki/Carrot-Cheatsheet)

@@ -71,3 +71,4 @@ Commands:
 
 * [Monero Homepage](https://www.getmonero.org/)
   * [Monero GUI Wallet Source Code](https://github.com/monero-project/monero-gui)
+* [Building Monerod from Source](https://xmr.osoyalce.com/pages/Building-Monerod-from-Source.html)

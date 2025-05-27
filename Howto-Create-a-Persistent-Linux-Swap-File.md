@@ -1,8 +1,3 @@
----
-Title: Howto Create a Persistent Swapfile
-Date: 2025-05-27
----
-
 Create the file:
 
 ```

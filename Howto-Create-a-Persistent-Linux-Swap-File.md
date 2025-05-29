@@ -1,3 +1,8 @@
+Check your current swap configuration:
+```
+free -m
+```
+
 Create the file:
 
 ```

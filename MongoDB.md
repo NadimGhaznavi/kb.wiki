@@ -52,7 +52,8 @@ Example:
 ```
 # Links
 
-* [MongoDB Homepage](https://www.mongodb.com/)
+* [MongoDb Homepage](https://www.mongodb.com/)
+* [MongoDb ulimit settings](https://www.mongodb.com/docs/manual/reference/ulimit/)
 * [Hevo MongoDb Replication HOWTO](https://hevodata.com/learn/mongodb-replica-set-config/)
 * [MongoDB Replication](https://www.mongodb.com/docs/manual/replication/)
 * [Create and Query a Time Series Collection](https://www.mongodb.com/docs/manual/core/timeseries/timeseries-procedures/#std-label-timeseries-create-query-procedures)

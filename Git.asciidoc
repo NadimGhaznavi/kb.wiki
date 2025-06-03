@@ -23,7 +23,8 @@ git log --oneline
 
 # See the Details of a Commit
 
-Use the Git *commit tag*
+Use the Git *commit tag*. See the [Print a List of Repository Changes](#print-a-list-of-repository-commits) section to get a list of commit tags.
+
 ```
 git show f814dd7
 ```
@@ -38,8 +39,6 @@ TBD
 
 # Checkout by Commit Tag
 
-
-```
 E.g.
 ```
 git checkout a1e8fb5

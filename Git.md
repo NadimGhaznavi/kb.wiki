@@ -1,33 +1,48 @@
 # Table of Contents
 
-* [Create a new local repository and sync it with a GitHub repository](#create-a-new-local-repository-and-sync-it-with-a-github-repository)
+* [Print a List of Repository Changes](#print-a-list-of-repository-commits)
+* [See the Details of a Commit](#see-dthe-details-of-a-commit)
+* [Undo a Git Commit](#undo-git-commit)
+* [Checkout by Commit Tag](#checkout-by-commit-tag)
 * [Clone a repository](#clone-a-repository)
 * [Clone the Wiki site for a repository](#clone-the-wiki-site-for-a-repository)
-* [Configure a local repository to use SSH authentication with GitHub](#configure-a-local-repository-to-use-ssh-authentication-with-github)
-* [Print a list of repository changes](#print-a-list-of-repository-changes)
-  * [Undo Git changes](#undo-git-changes)
+* [Setup SSH Authentication with GitHub](#configure-a-local-repository-to-use-ssh-authentication-with-github)
 
-# Print a list of repository changes
+---
+
+# Print a List of Repository Changes
+
+Changes in git are *commits*, the command below shows the *commit tag* and *commit message*.
+
 ```
 git log --oneline
 ```
-This shows the commit message and the commit tag.
 
-## Undo Git changes
+
+---
+
+# See the Details of a Commit
+
+Use the Git *commit tag*
 ```
-git checkout COMMIT-TAG
+git show f814dd7
+```
+
+---
+
+# Undo a Git Commit
+
+TBD
+
+---
+
+# Checkout by Commit Tag
+
+
 ```
 E.g.
 ```
 git checkout a1e8fb5
-```
-
-# Create a new local repository and sync it with a GitHub repository
-```
-git init
-git remote add origin git@github.com:NadimGhaznavi/backups.git
-git pull origin main
-git push --set-upstream origin main
 ```
 
 # Clone a repository
@@ -44,12 +59,18 @@ complain about missing dependencies in the *external* directory.
 ```
 git clone --recursive https://github.com/SChernykh/p2pool
 ```
+
+---
+
 # Clone the Wiki site for a repository
+
 ```
 git clone git@github.com:YOUR_USERNAME/YOUR_REPOSITORY.wiki.git
 ```
 
-# Configure a local repository to use SSH authentication with GitHub
+---
+
+# Setup SSH authentication with GitHub
 
 ```
 git remote set-url origin git@github.com:NadimGhaznavi/kb.wiki.git

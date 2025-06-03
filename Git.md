@@ -32,7 +32,9 @@ git show f814dd7
 
 # Undo a Git Commit
 
-TBD
+```
+git revert f814dd7
+```
 
 ---
 

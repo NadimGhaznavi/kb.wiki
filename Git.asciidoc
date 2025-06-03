@@ -18,7 +18,6 @@ Changes in git are *commits*, the command below shows the *commit tag* and *comm
 git log --oneline
 ```
 
-
 ---
 
 # See the Details of a Commit
@@ -39,22 +38,19 @@ TBD
 
 # Checkout by Commit Tag
 
-E.g.
 ```
 git checkout a1e8fb5
 ```
 
 # Clone a repository
 
-An example showing the cloning command to snap a copy of the xmrig/xmrig Github repository.
 ```
 git clone git@github.com:NadimGhaznavi/db4e
 ```
 
 Another example, cloning the Monero XMR's P2Pool software by SChernykh, but this time we also
-clone any *3rd Party* software which the build depends on. In the case of P2Pool, that's a significant amount of additional software and having the exact versions is critical for a 
-successful build. If you don't use `--recursive` when cloning this repository your build will
-complain about missing dependencies in the *external* directory.
+clone any *3rd Party* software which the build depends on. A software build may fail without the `--recursive` switch.
+
 ```
 git clone --recursive https://github.com/SChernykh/p2pool
 ```

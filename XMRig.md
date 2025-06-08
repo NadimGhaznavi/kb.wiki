@@ -4,3 +4,7 @@ The `hwloc15` library is required for XMRig. For Debian based systems use the co
 ```
 sudo apt install libhwloc15
 ```
+
+# Links
+
+* [XMRig on GitHub](https://github.com/xmrig/xmrig)

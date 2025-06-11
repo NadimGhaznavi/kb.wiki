@@ -1,3 +1,8 @@
+Check your current swap configuration:
+```
+free -m
+```
+
 Create the file:
 
 ```
@@ -6,7 +11,7 @@ sudo dd if=/dev/zero of=/swapfile bs=1MB count=10240
 
 This will create a 10 Gb file on your filesystem.
 
-Tighten the permissions:
+Lock down the file permissions:
 
 ```
 sudo chmod 600 /swapfile

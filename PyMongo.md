@@ -187,3 +187,4 @@ posts.count_documents({"author": "Mike"})
 # Links
 
 * [PyMongo Documentation Homepage](https://pymongo.readthedocs.io/en/stable/)
+* [PyMongo Docs from w3schools](https://www.w3schools.com/python/python_mongodb_query.asp)
